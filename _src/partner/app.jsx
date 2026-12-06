@@ -78,7 +78,7 @@ function App() {
     useEffect(() => auth.onAuthStateChanged(u => setUser(u && !u.isAnonymous ? u : null)), []);
 
     if (user === undefined) {
-        return <div className="min-h-screen bg-[#1A1D1F] flex items-center justify-center text-white font-bold">Loading…</div>;
+        return <div className="min-h-screen bg-[#1A1C1E] flex items-center justify-center text-white font-bold">Loading…</div>;
     }
     if (!user) return <LoginPage />;
     return <StarRewardsApp user={user} onBack={() => auth.signOut()} />;
@@ -116,15 +116,14 @@ function LoginPage() {
     };
 
     return (
-        <div className="min-h-screen bg-[#1A1D1F] flex items-center justify-center p-6 animate-float-up">
+        <div className="min-h-screen bg-[#1A1C1E] flex items-center justify-center p-6 animate-float-up">
             <div className="bg-white rounded-[2.5rem] p-8 max-w-sm w-full shadow-2xl relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-32 h-32 bg-[#D6B063] rounded-bl-full opacity-20"></div>
+                <div className="absolute top-0 left-0 w-full h-[2px] bg-[#B08D57]"></div>
                 <a href="/" className="absolute top-6 right-6 text-gray-400 hover:text-black" aria-label="Back to website"><Icons.X className="w-6 h-6"/></a>
 
-                <div className="w-16 h-16 bg-[#1A1D1F] rounded-2xl flex items-center justify-center mb-6 text-[#D6B063]">
-                    <Icons.Lock className="w-8 h-8"/>
-                </div>
+                <svg width="56" height="56" viewBox="0 0 96 96" aria-hidden="true" className="mb-6"><path d="M74 26.1A34 34 0 1 0 74 69.9" fill="none" stroke="#1A1C1E" strokeWidth="7"/><rect x="38" y="38" width="20" height="20" fill="#B08D57"/></svg>
 
+                <p className="text-xs font-bold tracking-[0.3em] uppercase text-[#5E6266] mb-2">Concrete World</p>
                 <h1 className="text-3xl font-black mb-2">Staff Login</h1>
                 <p className="text-gray-500 mb-8 font-medium">Sign in with your staff account to open the rewards dashboard.</p>
 
@@ -132,16 +131,16 @@ function LoginPage() {
                     <label className="block">
                         <span className="block text-sm font-bold text-gray-600 mb-1">Email</span>
                         <input type="email" value={email} onChange={e => { setEmail(e.target.value); setErr(''); }} autoComplete="username" required autoFocus
-                            className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl p-4 font-bold focus:outline-none focus:border-[#D6B063] transition-colors" />
+                            className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl p-4 font-bold focus:outline-none focus:border-[#B08D57] transition-colors" />
                     </label>
                     <label className="block">
                         <span className="block text-sm font-bold text-gray-600 mb-1">Password</span>
                         <input type="password" value={password} onChange={e => { setPassword(e.target.value); setErr(''); }} autoComplete="current-password" required
-                            className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl p-4 font-bold focus:outline-none focus:border-[#D6B063] transition-colors" />
+                            className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl p-4 font-bold focus:outline-none focus:border-[#B08D57] transition-colors" />
                     </label>
                     {err && <p role="alert" className="text-red-600 text-sm font-bold text-center">{err}</p>}
                     {info && <p role="status" className="text-green-700 text-sm font-bold text-center">{info}</p>}
-                    <button disabled={busy} className="w-full bg-[#1A1D1F] text-white py-4 rounded-xl font-bold text-lg shadow-lg hover:bg-black transition-transform active:scale-95 disabled:opacity-60">
+                    <button disabled={busy} className="w-full bg-[#1A1C1E] text-white py-4 rounded-xl font-bold text-lg shadow-lg hover:bg-black transition-transform active:scale-95 disabled:opacity-60">
                         {busy ? 'Signing in…' : 'Sign in'}
                     </button>
                     <button type="button" onClick={reset} className="w-full text-sm font-bold text-gray-500 hover:text-black">Forgot password?</button>
@@ -171,12 +170,12 @@ function LoginPage() {
             }, [user]);
 
             return (
-                <div className="min-h-screen bg-[#F8F9FA] pb-32 animate-float-up text-[#11142D]">
-                    <header className="sticky top-0 z-30 pt-4 px-4 pb-2 bg-[#F8F9FA]/95 backdrop-blur">
-                        <div className="bg-[#1A1D1F] rounded-2xl p-4 shadow-xl flex justify-between items-center text-white border border-gray-800">
+                <div className="min-h-screen bg-[#EDEAE4] pb-32 animate-float-up text-[#1A1C1E]">
+                    <header className="sticky top-0 z-30 pt-4 px-4 pb-2 bg-[#EDEAE4]/95 backdrop-blur">
+                        <div className="bg-[#1A1C1E] rounded-2xl p-4 shadow-xl flex justify-between items-center text-white border border-gray-800">
                             <div className="flex items-center gap-3">
-                                <div className="bg-[#B5E4CA] p-2 rounded-lg text-black"><Icons.PaintBucket className="w-5 h-5"/></div>
-                                <div><h2 className="font-black leading-none">CONCRETE WORLD</h2><p className="text-[10px] text-gray-400 font-bold uppercase">Portal</p></div>
+                                <svg width="36" height="36" viewBox="0 0 96 96" aria-hidden="true"><path d="M74 26.1A34 34 0 1 0 74 69.9" fill="none" stroke="#EDEAE4" strokeWidth="7"/><rect x="38" y="38" width="20" height="20" fill="#B08D57"/></svg>
+                                <div><h2 className="font-bold leading-none tracking-[0.3em] text-sm">CONCRETE WORLD</h2><p className="text-[10px] text-gray-400 font-bold uppercase">Portal</p></div>
                             </div>
                             <button onClick={onBack} className="p-2 hover:bg-white/10 rounded-full transition"><Icons.LogOut className="w-5 h-5 text-gray-400"/></button>
                         </div>
@@ -191,7 +190,7 @@ function LoginPage() {
                     </main>
 
                     <div className="fixed bottom-6 left-6 right-6 z-40">
-                        <div className="bg-[#1A1D1F] text-gray-400 rounded-3xl h-20 shadow-2xl flex justify-around items-center px-4 max-w-md mx-auto border border-gray-800">
+                        <div className="bg-[#1A1C1E] text-gray-400 rounded-3xl h-20 shadow-2xl flex justify-around items-center px-4 max-w-md mx-auto border border-gray-800">
                             <NavBtn active={tab==='scan'} onClick={()=>setTab('scan')} icon={Icons.QrCode} label="Scan" />
                             <NavBtn active={tab==='painters'} onClick={()=>setTab('painters')} icon={Icons.Users} label="Painters" />
                             <NavBtn active={tab==='dash'} onClick={()=>setTab('dash')} icon={Icons.LayoutDashboard} label="Dash" />
@@ -204,7 +203,7 @@ function LoginPage() {
 
         const NavBtn = ({active, onClick, icon:I, label}) => (
             <button onClick={onClick} className={`flex flex-col items-center gap-1 w-14 ${active?'text-white':'hover:text-gray-300'}`}>
-                <div className={`p-2 rounded-xl transition-all ${active?'bg-[#6C5DD3] shadow-lg shadow-indigo-900/50':''}`}><I className="w-5 h-5"/></div>
+                <div className={`p-2 rounded-xl transition-all ${active?'bg-[#1A1C1E] shadow-lg shadow-indigo-900/50':''}`}><I className="w-5 h-5"/></div>
                 {active && <span className="text-[10px] font-bold">{label}</span>}
             </button>
         );
@@ -278,7 +277,7 @@ function LoginPage() {
                     {cameraMode && (
                         <div className="fixed inset-0 z-[100] bg-black flex flex-col items-center justify-center p-4">
                             <h3 className="text-white font-bold mb-4">Scanning...</h3>
-                            <div id="reader" className="bg-black w-full max-w-sm h-80 overflow-hidden rounded-xl border-2 border-[#6C5DD3]"></div>
+                            <div id="reader" className="bg-black w-full max-w-sm h-80 overflow-hidden rounded-xl border-2 border-[#1A1C1E]"></div>
                             <button onClick={()=>setCameraMode(false)} className="mt-8 bg-white/20 text-white px-8 py-3 rounded-full font-bold backdrop-blur-md">Close Camera</button>
                         </div>
                     )}
@@ -288,7 +287,7 @@ function LoginPage() {
                             <div className="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mx-auto mb-6"><Icons.QrCode className="w-8 h-8"/></div>
                             <h2 className="text-2xl font-bold">Scan Token</h2>
                             
-                            <button onClick={()=>setCameraMode(true)} className="mt-6 w-full bg-[#6C5DD3] text-white py-4 rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg hover:bg-[#5a4db0] transition-transform active:scale-95">
+                            <button onClick={()=>setCameraMode(true)} className="mt-6 w-full bg-[#1A1C1E] text-white py-4 rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg hover:bg-[#2C2F32] transition-transform active:scale-95">
                                 <Icons.Camera className="w-5 h-5"/> Open Camera
                             </button>
 
@@ -300,7 +299,7 @@ function LoginPage() {
 
                             <form onSubmit={scan} className="space-y-4">
                                 <input value={input} onChange={e=>setInput(e.target.value)} placeholder="HALO400-XXXX" className="trantor-input w-full p-4 text-center font-mono font-bold text-lg uppercase" />
-                                <button className="w-full bg-[#1A1D1F] text-white py-4 rounded-xl font-bold">Verify Code</button>
+                                <button className="w-full bg-[#1A1C1E] text-white py-4 rounded-xl font-bold">Verify Code</button>
                             </form>
                             {error && <div className="mt-4 text-red-500 font-bold bg-red-50 p-2 rounded">{error}</div>}
                         </div>
@@ -321,7 +320,7 @@ function LoginPage() {
                     )}
 
                     {view.startsWith('step') && (
-                        <div className="fixed inset-0 z-50 bg-[#1A1D1F]/90 backdrop-blur-sm p-4 overflow-y-auto">
+                        <div className="fixed inset-0 z-50 bg-[#1A1C1E]/90 backdrop-blur-sm p-4 overflow-y-auto">
                             <div className="bg-white rounded-[2rem] p-6 max-w-md mx-auto mt-10 shadow-2xl relative">
                                 <button onClick={()=>setView('idle')} className="absolute top-6 right-6"><Icons.X/></button>
                                 <h2 className="text-2xl font-black mb-1">Redeem</h2>
@@ -363,10 +362,10 @@ function LoginPage() {
                         </div>
                     )}
                     {view === 'success' && (
-                        <div className="trantor-card bg-[#1A1D1F] text-white p-10 text-center flex flex-col items-center justify-center min-h-[50vh]">
-                            <div className="w-20 h-20 bg-[#B5E4CA] rounded-full flex items-center justify-center text-black mb-6 animate-bounce"><Icons.CheckCircle className="w-10 h-10"/></div>
+                        <div className="trantor-card bg-[#1A1C1E] text-white p-10 text-center flex flex-col items-center justify-center min-h-[50vh]">
+                            <div className="w-20 h-20 bg-[#D8D4CB] rounded-full flex items-center justify-center text-black mb-6 animate-bounce"><Icons.CheckCircle className="w-10 h-10"/></div>
                             <p className="text-gray-400 text-xs font-bold uppercase tracking-widest mb-2">Total Amount Redeemed</p>
-                            <h1 className="text-5xl font-black mb-8 text-[#B5E4CA]">{getAmt(scanned.id)} RS</h1>
+                            <h1 className="text-5xl font-black mb-8 text-[#D8D4CB]">{getAmt(scanned.id)} RS</h1>
                             <button onClick={()=>setView('idle')} className="w-full bg-white text-black py-4 rounded-xl font-bold">Scan Next</button>
                         </div>
                     )}
@@ -394,13 +393,13 @@ function LoginPage() {
             return (
                 <div className="pb-20 space-y-4">
                     <div className="flex justify-between items-end px-2">
-                        <div><h2 className="text-2xl font-bold">Painters</h2><p className="text-xs text-gray-500 font-bold">Total Payout: <span className="text-[#6C5DD3]">₹{grandTotal.toLocaleString()}</span></p></div>
+                        <div><h2 className="text-2xl font-bold">Painters</h2><p className="text-xs text-gray-500 font-bold">Total Payout: <span className="text-[#1A1C1E]">₹{grandTotal.toLocaleString()}</span></p></div>
                         <div className="bg-white px-3 py-1 rounded-lg border text-xs font-bold flex gap-2 items-center"><Icons.Users className="w-3 h-3"/> {stats.length}</div>
                     </div>
                     {top3.length > 0 && (
                         <div className="grid grid-cols-3 gap-2 items-end mb-4 px-2">
                             {top3[1] && <div className="flex flex-col items-center"><div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center font-bold">{top3[1].name.charAt(0)}</div><p className="text-xs font-bold mt-1">{top3[1].name.split(' ')[0]}</p><p className="text-[10px]">₹{top3[1].total}</p><div className="h-16 w-full bg-gray-200 rounded-t-xl mt-1"></div></div>}
-                            {top3[0] && <div className="flex flex-col items-center"><Icons.Crown className="w-4 h-4 text-yellow-500 mb-1"/><div className="w-14 h-14 bg-yellow-100 rounded-full flex items-center justify-center font-bold border-2 border-yellow-400">{top3[0].name.charAt(0)}</div><p className="text-xs font-bold mt-1">{top3[0].name.split(' ')[0]}</p><p className="text-[10px] font-black text-[#6C5DD3]">₹{top3[0].total}</p><div className="h-24 w-full bg-yellow-100 rounded-t-xl mt-1"></div></div>}
+                            {top3[0] && <div className="flex flex-col items-center"><Icons.Crown className="w-4 h-4 text-yellow-500 mb-1"/><div className="w-14 h-14 bg-yellow-100 rounded-full flex items-center justify-center font-bold border-2 border-yellow-400">{top3[0].name.charAt(0)}</div><p className="text-xs font-bold mt-1">{top3[0].name.split(' ')[0]}</p><p className="text-[10px] font-black text-[#1A1C1E]">₹{top3[0].total}</p><div className="h-24 w-full bg-yellow-100 rounded-t-xl mt-1"></div></div>}
                             {top3[2] && <div className="flex flex-col items-center"><div className="w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center font-bold">{top3[2].name.charAt(0)}</div><p className="text-xs font-bold mt-1">{top3[2].name.split(' ')[0]}</p><p className="text-[10px]">₹{top3[2].total}</p><div className="h-12 w-full bg-orange-100 rounded-t-xl mt-1"></div></div>}
                         </div>
                     )}
@@ -408,10 +407,10 @@ function LoginPage() {
                         {stats.map((p, i) => (
                             <div key={i} className="bg-white rounded-2xl p-4 shadow-sm border flex justify-between items-center">
                                 <div className="flex gap-3 items-center">
-                                    <div className="w-10 h-10 bg-gray-100 rounded-xl flex items-center justify-center font-bold text-[#1A1D1F]">{p.name.charAt(0)}</div>
+                                    <div className="w-10 h-10 bg-gray-100 rounded-xl flex items-center justify-center font-bold text-[#1A1C1E]">{p.name.charAt(0)}</div>
                                     <div><h4 className="font-bold text-sm">{p.name}</h4><p className="text-[10px] text-gray-400">{p.place} • {p.count} Tkn</p></div>
                                 </div>
-                                <div className="font-black text-[#6C5DD3]">₹{p.total.toLocaleString()}</div>
+                                <div className="font-black text-[#1A1C1E]">₹{p.total.toLocaleString()}</div>
                             </div>
                         ))}
                     </div>
@@ -447,16 +446,16 @@ function LoginPage() {
                 <div className="pb-20 space-y-4">
                     <div className="flex justify-between items-center px-2">
                         <h2 className="text-2xl font-bold">History</h2>
-                        <button onClick={()=>setShowGen(true)} className="bg-[#1A1D1F] text-white px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-2"><Icons.Plus className="w-4 h-4"/> Generate</button>
+                        <button onClick={()=>setShowGen(true)} className="bg-[#1A1C1E] text-white px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-2"><Icons.Plus className="w-4 h-4"/> Generate</button>
                     </div>
                     <div className="space-y-3">
                         {tokens.slice(0,10).map(t=>(
                             <div key={t.id} className="dropify-card p-4 flex justify-between items-center">
                                 <div className="flex gap-3 items-center">
-                                    <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${t.status==='redeemed'?'bg-[#B5E4CA] text-black':'bg-gray-100 text-gray-400'}`}>{t.status==='redeemed'?<Icons.CheckCircle className="w-5 h-5"/>:<Icons.Package className="w-5 h-5"/>}</div>
-                                    <div><p className="font-bold text-sm text-[#1A1D1F]">{t.id}</p><p className="text-[10px] font-bold text-gray-400 uppercase">{t.status}</p></div>
+                                    <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${t.status==='redeemed'?'bg-[#D8D4CB] text-black':'bg-gray-100 text-gray-400'}`}>{t.status==='redeemed'?<Icons.CheckCircle className="w-5 h-5"/>:<Icons.Package className="w-5 h-5"/>}</div>
+                                    <div><p className="font-bold text-sm text-[#1A1C1E]">{t.id}</p><p className="text-[10px] font-bold text-gray-400 uppercase">{t.status}</p></div>
                                 </div>
-                                <div className="text-right"><p className="font-black text-[#6C5DD3]">₹{getAmt(t.id)}</p><p className="text-[10px] font-bold text-gray-400">{t.painterName ? t.painterName.split(' ')[0] : '-'}</p></div>
+                                <div className="text-right"><p className="font-black text-[#1A1C1E]">₹{getAmt(t.id)}</p><p className="text-[10px] font-bold text-gray-400">{t.painterName ? t.painterName.split(' ')[0] : '-'}</p></div>
                             </div>
                         ))}
                     </div>
@@ -474,7 +473,7 @@ function LoginPage() {
                                         <option value="PIXA100">PIXA 10L (100 Rs)</option>
                                     </select>
                                     <input type="number" className="trantor-input w-full p-3 font-bold" value={qty} onChange={e=>setQty(e.target.value)} min="1" max="100"/>
-                                    <button className="w-full bg-[#1A1D1F] text-white py-3 rounded-xl font-bold">Generate</button>
+                                    <button className="w-full bg-[#1A1C1E] text-white py-3 rounded-xl font-bold">Generate</button>
                                     <button type="button" onClick={()=>setShowGen(false)} className="w-full text-gray-500 font-bold text-sm">Cancel</button>
                                 </form>
                             </div>
@@ -498,7 +497,7 @@ function LoginPage() {
                             <p className="text-indigo-200 text-[10px] font-bold uppercase mb-1">Payout</p><h3 className="text-2xl font-black">₹{(total/1000).toFixed(1)}k</h3>
                         </div>
                         <div className="dropify-card p-4 flex flex-col justify-between">
-                            <div className="w-8 h-8 bg-[#B5E4CA] rounded-lg flex items-center justify-center mb-2"><Icons.Users className="w-4 h-4"/></div>
+                            <div className="w-8 h-8 bg-[#D8D4CB] rounded-lg flex items-center justify-center mb-2"><Icons.Users className="w-4 h-4"/></div>
                             <div><p className="text-gray-400 text-[10px] font-bold uppercase">Painters</p><h3 className="text-xl font-bold">{new Set(redeemed.map(t=>t.painterName)).size}</h3></div>
                         </div>
                     </div>
@@ -510,7 +509,7 @@ function LoginPage() {
                                 return (
                                     <div key={b}>
                                         <div className="flex justify-between text-xs font-bold mb-1"><span>{b}</span><span className="text-gray-400">{c}</span></div>
-                                        <div className="h-2 bg-gray-100 rounded-full overflow-hidden"><div className="h-full rounded-full transition-all duration-1000 bg-[#1A1D1F]" style={{width:`${(c/max)*100}%`}}></div></div>
+                                        <div className="h-2 bg-gray-100 rounded-full overflow-hidden"><div className="h-full rounded-full transition-all duration-1000 bg-[#1A1C1E]" style={{width:`${(c/max)*100}%`}}></div></div>
                                     </div>
                                 );
                             })}

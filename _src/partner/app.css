@@ -4,7 +4,7 @@
 
 /* Custom styles carried over from the original portal */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap');
-body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background-color: #F8F9FA; color: #11142D; margin: 0; }
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background-color: #EDEAE4; color: #1A1C1E; margin: 0; }
 
 /* Glassmorphism & Animations */
 .glass-nav { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(108, 93, 211, 0.1); }
@@ -14,14 +14,14 @@ body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; ba
 /* Custom UI Elements */
 .trantor-card { background: white; border-radius: 2rem; box-shadow: 0 10px 40px -10px rgba(0,0,0,0.05); }
 .trantor-input { background: #F4F5F6; border: 2px solid transparent; border-radius: 1.25rem; transition: all 0.2s; }
-.trantor-input:focus { background: #fff; border-color: #B5E4CA; outline: none; box-shadow: 0 0 0 4px rgba(181, 228, 202, 0.2); }
+.trantor-input:focus { background: #fff; border-color: #D8D4CB; outline: none; box-shadow: 0 0 0 4px rgba(181, 228, 202, 0.2); }
 .dropify-card { background: white; border-radius: 1.5rem; box-shadow: 0 4px 24px rgba(0,0,0,0.03); }
-.dropify-purple-card { background: #6C5DD3; color: white; border-radius: 1.5rem; position: relative; overflow: hidden; }
+.dropify-purple-card { background: #1A1C1E; color: white; border-radius: 1.5rem; position: relative; overflow: hidden; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 
 /* Vibrant Gradient Text */
 .text-gradient {
-    background: linear-gradient(135deg, #6C5DD3 0%, #B5E4CA 100%);
+    background: linear-gradient(135deg, #1A1C1E 0%, #D8D4CB 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
