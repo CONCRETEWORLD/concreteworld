@@ -9,7 +9,7 @@
   <meta name="description" content="Concrete World, Bagalkot Road, Aminagad: cement, steel, paints, tiles, electricals, plumbing, sanitaryware, plywood and hardware from trusted brands, with honest advice from a civil engineer. Call or WhatsApp 86607 75309.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://concreteworld.co.in/">
-  <meta name="theme-color" content="#EDEAE4">
+  <meta name="theme-color" content="#0E0F10">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_IN">
@@ -32,6 +32,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jost-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <script src="/assets/site.js" defer></script>
 
@@ -71,8 +72,8 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-
-  <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+  <div class="progress" aria-hidden="true"></div>
+<svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
     <defs>
       <!-- Concrete World mark: the open ring (the world, a "C", a doorway) and the brass building block -->
       <symbol id="mark" viewBox="0 0 96 96"><path d="M74 26.1A34 34 0 1 0 74 69.9" fill="none" stroke="currentColor" stroke-width="7"/><rect x="38" y="38" width="20" height="20" fill="#B08D57"/></symbol>
@@ -90,8 +91,19 @@
       <symbol id="i-plan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V3h18v18z"/><path d="M3 9h7v12M14 3v8h7"/></symbol>
     </defs>
   </svg>
+  <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+      <symbol id="i-insta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    </defs>
+  </svg>
 
-  <header class="site-header">
+  <header class="hdr">
     <div class="wrap">
       <a class="brand" href="/">
         <svg class="mark" width="40" height="40" aria-hidden="true"><use href="#mark"/></svg>
@@ -100,249 +112,272 @@
       <nav class="nav" id="site-nav" aria-label="Main">
         <ul>
           <li><a href="#products">Products</a></li>
-          <li><a href="#how">How we help</a></li>
-          <li><a href="#brands">Brands</a></li>
+          <li><a href="#how">Process</a></li>
+          <li><a href="#showroom">Showroom</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#visit">Visit</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <div class="header-cta">
-        <a class="header-phone" href="tel:+918660775309">86607 75309</a>
-        <a class="btn btn-ink" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20a%20quote." rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+      <div class="hdr-cta">
+        <a class="btn btn-light btn-sm" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20a%20quote." rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Get a quote</a>
         <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
       </div>
     </div>
   </header>
 
   <main id="main">
+    <!-- HERO -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="scan" aria-hidden="true"></div>
+      <div class="wrap hero-in">
         <div>
-          <p class="label">Aminagad · Since 2020</p>
-          <h1 id="hero-title" class="display">Everything your building needs.</h1>
-          <p class="lead">Honest advice and genuine brands for every stage of your build, from cement and steel to the last coat of paint. All in one showroom on Bagalkot Road.</p>
+          <p class="tag"><span class="dot"></span>Aminagad · Since 2020</p>
+          <h1 id="hero-title">
+            <span class="ln"><span>Everything</span></span>
+            <span class="ln"><span class="outline">your building</span></span>
+            <span class="ln"><span>needs<i class="sq" aria-hidden="true"></i></span></span>
+          </h1>
+          <p class="sr-only">Cement, steel, paints, tiles, plumbing, electricals, sanitaryware and hardware in one showroom.</p>
+          <p class="rotator" aria-hidden="true"><span class="bar"></span><span class="win"><span class="list"><span>Cement</span><span>Steel</span><span>Paints</span><span>Tiles</span><span>Plumbing</span><span>Electricals</span><span>Sanitaryware</span><span>Hardware</span><span>Cement</span></span></span></p>
           <div class="hero-actions">
-            <a class="btn btn-ink" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20a%20quote." rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Get a quote on WhatsApp</a>
-            <a class="btn btn-line" href="tel:+918660775309"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 86607 75309</a>
+            <a class="btn btn-light" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20a%20quote." rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Get a quote</a>
+            <a class="btn btn-ghost" href="tel:+918660775309"><svg aria-hidden="true"><use href="#i-phone"/></svg>86607 75309</a>
           </div>
-          <ul class="proof">
-            <li>Founded by a civil engineer</li>
-            <li>Official JSW partner</li>
-            <li>12+ trusted brands</li>
-          </ul>
         </div>
-        <figure class="hero-figure">
-          <picture>
-            <source type="image/webp" srcset="/assets/img/store-480.webp 480w, /assets/img/store-800.webp 800w, /assets/img/store-1200.webp 1200w" sizes="(max-width: 920px) 92vw, 540px">
-            <img src="/assets/img/store-1200.jpg" width="1200" height="800" alt="The Concrete World showroom building on Bagalkot Road, Aminagad" fetchpriority="high" decoding="async">
-          </picture>
-          <figcaption><span><b>Official JSW Partner</b><span>Authorised dealer</span></span></figcaption>
-        </figure>
+
+        <div class="visual" aria-hidden="true">
+          <svg viewBox="0 0 500 500">
+            <g stroke="rgba(237,234,228,.12)" stroke-width="1" stroke-dasharray="3 6">
+              <path d="M250 0v500M0 250h500"/>
+            </g>
+            <g class="v-spin"><circle cx="250" cy="250" r="225" fill="none" stroke="rgba(237,234,228,.28)" stroke-width="9" stroke-dasharray="1.2 10.6"/></g>
+            <g class="v-spin-r"><circle cx="250" cy="250" r="190" fill="none" stroke="rgba(176,141,87,.55)" stroke-width="1" stroke-dasharray="80 18 4 18"/></g>
+            <circle cx="250" cy="250" r="160" fill="none" stroke="rgba(237,234,228,.08)"/>
+            <path class="v-ring" d="M349.4 166.3A130 130 0 1 0 349.4 333.7" fill="none" stroke="#EDEAE4" stroke-width="26"/>
+            <g class="v-block"><rect x="211.8" y="211.8" width="76.5" height="76.5" fill="#B08D57" class="glowsq"/></g>
+            <g class="v-orbit">
+              <rect x="245" y="20" width="10" height="10" fill="#B08D57"/>
+              <rect x="446" y="356" width="8" height="8" fill="#EDEAE4"/>
+              <rect x="46" y="356" width="8" height="8" fill="none" stroke="#EDEAE4"/>
+            </g>
+            <g class="v-dim" stroke="rgba(237,234,228,.35)" fill="none">
+              <path d="M120 440h260M120 432v16M380 432v16"/>
+              <path d="M455 120v260M447 120h16M447 380h16"/>
+            </g>
+            <g class="v-dim">
+              <text class="v-label" x="250" y="470" text-anchor="middle">Ø 260</text>
+              <text class="v-label" x="20" y="34">CW—01</text>
+              <text class="v-label" x="480" y="34" text-anchor="end">EST. 2020</text>
+            </g>
+          </svg>
+        </div>
       </div>
+      <div class="scroll-cue" aria-hidden="true"><i></i>Scroll</div>
     </section>
 
-    <section class="band on-ink" aria-label="Concrete World in numbers">
-      <dl class="wrap">
-        <div class="stat"><dt>Serving since</dt><dd>2020</dd></div>
-        <div class="stat"><dt>Happy clients</dt><dd>500+</dd></div>
-        <div class="stat"><dt>Trusted brands</dt><dd>12+</dd></div>
-        <div class="stat"><dt>Engineer-led advice</dt><dd>B.E. Civil</dd></div>
+    <!-- BRANDS MARQUEE -->
+    <section class="marquee" aria-label="Brands we sell">
+      <ul>
+        <li>Asian Paints</li><li>JSW Paints</li><li>National Paints</li><li>Orient Electric</li><li>Havells</li><li>Astral</li><li>Supreme</li><li>Jaquar</li><li>Essco</li><li>Century Ply</li><li>Häfele</li><li>Hettich</li>
+      </ul>
+      <ul aria-hidden="true">
+        <li>Asian Paints</li><li>JSW Paints</li><li>National Paints</li><li>Orient Electric</li><li>Havells</li><li>Astral</li><li>Supreme</li><li>Jaquar</li><li>Essco</li><li>Century Ply</li><li>Häfele</li><li>Hettich</li>
+      </ul>
+    </section>
+
+    <!-- NUMBERS -->
+    <section aria-label="Concrete World in numbers">
+      <dl class="wrap stats">
+        <div class="stat reveal"><dt>Serving since</dt><dd data-count="2020" data-from="2000">2020</dd></div>
+        <div class="stat reveal"><dt>Happy clients</dt><dd><span data-count="500">500</span><sup>+</sup></dd></div>
+        <div class="stat reveal"><dt>Top brands</dt><dd><span data-count="12">12</span><sup>+</sup></dd></div>
+        <div class="stat reveal"><dt>Categories</dt><dd><span data-count="8">8</span></dd></div>
       </dl>
     </section>
 
+    <!-- PRODUCTS -->
     <section id="products" class="section" aria-labelledby="products-title">
       <div class="wrap">
-        <div class="section-head reveal">
+        <div class="head reveal">
           <div>
-            <p class="label">What we sell</p>
-            <h2 id="products-title" class="display">From foundation to finish.</h2>
+            <p class="tag"><span class="dot"></span>Products</p>
+            <h2 id="products-title">Foundation <em>to</em> finish.</h2>
           </div>
-          <p>Choose a category to ask for today's prices on WhatsApp. We reply with availability and a clear quote.</p>
+          <p class="side">Tap a category. Get today's price on WhatsApp.</p>
         </div>
-        <div class="products reveal">
-          <a class="product" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20cement%20and%20steel." rel="noopener">
-            <svg class="ico" aria-hidden="true"><use href="#i-cement"/></svg>
-            <h3>Cement &amp; Steel</h3>
-            <p>Cement, TMT steel and core materials for new construction and repairs.</p>
-            <span class="ask">Ask for prices <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="product" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20paints." rel="noopener">
-            <svg class="ico" aria-hidden="true"><use href="#i-paint"/></svg>
-            <h3>Paints</h3>
-            <p>Interior and exterior emulsions, primers and finishes, with help choosing shades.</p>
-            <p class="brands">Asian Paints · JSW · National</p>
-            <span class="ask">Ask for prices <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="product" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20tiles." rel="noopener">
-            <svg class="ico" aria-hidden="true"><use href="#i-tiles"/></svg>
-            <h3>Tiles</h3>
-            <p>Floor and wall tiles for homes, kitchens, bathrooms and shops.</p>
-            <span class="ask">Ask for prices <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="product" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20electricals%20and%20lighting." rel="noopener">
-            <svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg>
-            <h3>Electrical &amp; Lighting</h3>
-            <p>Wires, switches, fans and LED lighting for homes and shops.</p>
-            <p class="brands">Orient Electric · Havells</p>
-            <span class="ask">Ask for prices <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="product" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20pipes%20and%20plumbing." rel="noopener">
-            <svg class="ico" aria-hidden="true"><use href="#i-pipe"/></svg>
-            <h3>Pipes &amp; Plumbing</h3>
-            <p>PVC, CPVC and UPVC pipes and fittings for water supply and drainage.</p>
-            <p class="brands">Astral · Supreme</p>
-            <span class="ask">Ask for prices <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="product" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20bathware%20and%20sanitaryware." rel="noopener">
-            <svg class="ico" aria-hidden="true"><use href="#i-bath"/></svg>
-            <h3>Bathware &amp; Sanitary</h3>
-            <p>Taps, showers, closets and bathroom fittings for a modern finish.</p>
-            <p class="brands">Jaquar · Essco · Astral</p>
-            <span class="ask">Ask for prices <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="product" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20plywood%20and%20hardware." rel="noopener">
-            <svg class="ico" aria-hidden="true"><use href="#i-ply"/></svg>
-            <h3>Plywood &amp; Hardware</h3>
-            <p>Plywood, hinges, channels, handles and fittings for furniture and doors.</p>
-            <p class="brands">Century Ply · Häfele · Hettich</p>
-            <span class="ask">Ask for prices <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="product dark" href="#how">
+
+        <div class="bento">
+          <a class="tile wide feature glow reveal" href="#how">
+            <span class="edge" aria-hidden="true"></span>
             <svg class="ico" aria-hidden="true"><use href="#i-plan"/></svg>
             <h3>Plan your build</h3>
-            <p>Not sure what you need? Get engineer-led help with quantities, products and budget.</p>
-            <span class="ask">See how it works <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            <p>Engineer-led help with quantities and budget.</p>
+            <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile wide reveal" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20cement%20and%20steel." rel="noopener">
+            <span class="num" aria-hidden="true">01</span>
+            <svg class="ico" aria-hidden="true"><use href="#i-cement"/></svg>
+            <h3>Cement &amp; Steel</h3>
+            <div class="chips"><span>Cement</span><span>TMT steel</span></div>
+            <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile reveal" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20paints." rel="noopener">
+            <span class="num" aria-hidden="true">02</span>
+            <svg class="ico" aria-hidden="true"><use href="#i-paint"/></svg>
+            <h3>Paints</h3>
+            <div class="chips"><span>Asian Paints</span><span>JSW</span><span>National</span></div>
+            <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile reveal" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20tiles." rel="noopener">
+            <span class="num" aria-hidden="true">03</span>
+            <svg class="ico" aria-hidden="true"><use href="#i-tiles"/></svg>
+            <h3>Tiles</h3>
+            <div class="chips"><span>Floor</span><span>Wall</span></div>
+            <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile reveal" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20electricals%20and%20lighting." rel="noopener">
+            <span class="num" aria-hidden="true">04</span>
+            <svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg>
+            <h3>Electricals</h3>
+            <div class="chips"><span>Orient</span><span>Havells</span></div>
+            <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile reveal" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20pipes%20and%20plumbing." rel="noopener">
+            <span class="num" aria-hidden="true">05</span>
+            <svg class="ico" aria-hidden="true"><use href="#i-pipe"/></svg>
+            <h3>Plumbing</h3>
+            <div class="chips"><span>Astral</span><span>Supreme</span></div>
+            <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile reveal" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20bathware%20and%20sanitaryware." rel="noopener">
+            <span class="num" aria-hidden="true">06</span>
+            <svg class="ico" aria-hidden="true"><use href="#i-bath"/></svg>
+            <h3>Bathware</h3>
+            <div class="chips"><span>Jaquar</span><span>Essco</span></div>
+            <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile reveal" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20prices%20for%20plywood%20and%20hardware." rel="noopener">
+            <span class="num" aria-hidden="true">07</span>
+            <svg class="ico" aria-hidden="true"><use href="#i-ply"/></svg>
+            <h3>Plywood &amp; Hardware</h3>
+            <div class="chips"><span>Century Ply</span><span>Häfele</span><span>Hettich</span></div>
+            <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile wide reveal" href="#contact">
+            <span class="num" aria-hidden="true">08</span>
+            <svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg>
+            <h3>Delivered across Aminagad</h3>
+            <div class="chips"><span>Pickup</span><span>Delivery</span></div>
+            <span class="go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
           </a>
         </div>
       </div>
     </section>
 
-    <section id="how" class="section paper" aria-labelledby="how-title">
+    <!-- PROCESS -->
+    <section id="how" class="section" aria-labelledby="how-title">
       <div class="wrap">
-        <div class="section-head reveal">
+        <div class="head reveal">
           <div>
-            <p class="label">How we help</p>
-            <h2 id="how-title" class="display">Advice first. Then the right materials.</h2>
+            <p class="tag"><span class="dot"></span>Process</p>
+            <h2 id="how-title">Advice first.</h2>
           </div>
-          <p>Buying for a new house or a small repair? We help you buy the right amount of the right product, so nothing is wasted.</p>
+          <p class="side">Right product. Right quantity. No waste.</p>
         </div>
-        <ol class="steps reveal">
-          <li>
-            <span class="step-no">01</span>
-            <h3>Tell us what you are building</h3>
-            <p>Send your drawing, area or material list on WhatsApp, or visit the showroom.</p>
-          </li>
-          <li>
-            <span class="step-no">02</span>
-            <h3>We plan it with you</h3>
-            <p>Quantities, product choices and a clear quote that fits your budget.</p>
-          </li>
-          <li>
-            <span class="step-no">03</span>
-            <h3>Collect or get delivery</h3>
-            <p>Pick up from Bagalkot Road, or get timely delivery across Aminagad.</p>
-          </li>
+        <ol class="steps">
+          <li class="track" aria-hidden="true"><i></i></li>
+          <li class="step reveal"><span class="node">01</span><h3>Share your plan</h3><p>Drawing, area or list on WhatsApp.</p></li>
+          <li class="step reveal"><span class="node">02</span><h3>Get a clear quote</h3><p>Quantities and products, within budget.</p></li>
+          <li class="step reveal"><span class="node">03</span><h3>Pickup or delivery</h3><p>Ready when you are.</p></li>
         </ol>
       </div>
     </section>
 
-    <section id="brands" class="section" aria-labelledby="brands-title">
+    <!-- SHOWROOM -->
+    <section id="showroom" class="showroom" aria-labelledby="showroom-title">
       <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <p class="label">Our partners</p>
-            <h2 id="brands-title" class="display">Brands you already trust.</h2>
+        <div class="frame reveal">
+          <picture>
+            <source type="image/webp" srcset="/assets/img/store-800.webp 800w, /assets/img/store-1200.webp 1200w" sizes="(max-width: 1240px) 96vw, 1240px">
+            <img src="/assets/img/store-1200.jpg" width="1200" height="800" alt="The Concrete World showroom building on Bagalkot Road, Aminagad" loading="lazy" decoding="async">
+          </picture>
+          <div class="badge-float"><span><b>Official JSW Partner</b><span>Authorised dealer</span></span></div>
+          <div class="over">
+            <p class="tag"><span class="dot"></span>Showroom</p>
+            <h2 id="showroom-title">Come see it all.</h2>
+            <p class="addr">AK Plaza, Bagalkot Road, Aminagad<br>Near Ayaan Motors Hero Showroom</p>
+            <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&amp;query=Concrete%20World%20AK%20Plaza%20Bagalkot%20Road%20Aminagad" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
           </div>
-          <p>Genuine products from India's leading construction and home-improvement brands, all in one place.</p>
         </div>
-        <ul class="brand-grid reveal">
-          <li>Asian Paints</li>
-          <li>JSW Paints</li>
-          <li>National Paints</li>
-          <li>Orient Electric</li>
-          <li>Havells</li>
-          <li>Astral</li>
-          <li>Supreme</li>
-          <li>Jaquar</li>
-          <li>Essco</li>
-          <li>Century Ply</li>
-          <li>Häfele</li>
-          <li>Hettich</li>
-        </ul>
-        <p class="partner-note">Official JSW partner and authorised dealer.</p>
       </div>
     </section>
 
-    <section id="about" class="section paper" aria-labelledby="about-title">
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-labelledby="about-title">
       <div class="wrap">
+        <h2 id="about-title" class="sr-only">About Concrete World</h2>
         <div class="about">
-          <div class="reveal">
-            <p class="label">About us</p>
-            <h2 id="about-title" class="display">A complete showroom, run with care.</h2>
-            <p class="lead">Concrete World (Ayaan Hardware) has supplied building materials in Aminagad since 2020. Homeowners, contractors, painters and architects come to us for genuine brands, fair prices and advice they can rely on.</p>
-            <ul class="values">
-              <li><h3>Material supply</h3><p>A complete range of trusted brands under one roof.</p></li>
-              <li><h3>Expert advice</h3><p>Engineer-led help with planning, quantities and budget.</p></li>
-              <li><h3>Genuine quality</h3><p>Authentic products, straight from the brands.</p></li>
-              <li><h3>Timely delivery</h3><p>Reliable delivery across Aminagad.</p></li>
-            </ul>
+          <div class="statement reveal">
+            <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+            <p class="tag"><span class="dot"></span>About</p>
+            <p class="big">Build with care. Genuine brands, honest advice, since 2020.</p>
+            <div class="who"><span class="av" aria-hidden="true">AK</span><span><b>Er. Ameersuhel A Khan</b><span>Founder · B.E. Civil</span></span></div>
           </div>
-          <div class="founder on-ink reveal">
-            <svg class="mark" width="56" height="56" aria-hidden="true"><use href="#mark"/></svg>
-            <p class="display founder-title">Build with care.</p>
-            <p class="founder-text">Every order gets the same honest advice: the right product, in the right quantity, within your budget.</p>
-            <div class="who"><b>Er. Ameersuhel A Khan</b><span>Founder · B.E. Civil</span></div>
-          </div>
+          <ul class="pills" aria-label="Why Concrete World">
+            <li class="pill reveal"><svg aria-hidden="true"><use href="#i-check"/></svg><h3>Genuine brands</h3></li>
+            <li class="pill reveal"><svg aria-hidden="true"><use href="#i-spark"/></svg><h3>Engineer-led advice</h3></li>
+            <li class="pill reveal"><svg aria-hidden="true"><use href="#i-box"/></svg><h3>Everything in one place</h3></li>
+            <li class="pill reveal"><svg aria-hidden="true"><use href="#i-truck"/></svg><h3>Timely delivery</h3></li>
+          </ul>
         </div>
         <div class="reviews">
           <blockquote class="review reveal">
-            <p>“Concrete World has been our reliable partner for multiple projects. Their quality materials and professional service have contributed significantly to our success.”</p>
-            <footer><b>Ravi Kumar</b> <span>· Project Manager</span></footer>
+            <p>“Reliable partner for multiple projects. Quality materials and professional service.”</p>
+            <footer><b>Ravi Kumar</b> · Project Manager</footer>
           </blockquote>
           <blockquote class="review reveal">
-            <p>“Excellent product range and knowledgeable staff. Their consultation service helped us select the right materials within budget constraints.”</p>
-            <footer><b>Sunita Patil</b> <span>· Architect</span></footer>
+            <p>“Excellent range and knowledgeable staff. They helped us choose within budget.”</p>
+            <footer><b>Sunita Patil</b> · Architect</footer>
           </blockquote>
         </div>
       </div>
     </section>
 
-    <section id="visit" class="section" aria-labelledby="visit-title">
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="grid-bg" aria-hidden="true"></div>
       <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <p class="label">Visit or get in touch</p>
-            <h2 id="visit-title" class="display">Come see the showroom.</h2>
-          </div>
-          <p>Send your requirements and we will reply with prices and availability. Or drop in for advice.</p>
+        <div class="cta-big reveal">
+          <p class="tag"><span class="dot"></span>Contact</p>
+          <h2 id="contact-title">Start your <span class="outline">build.</span></h2>
+          <a class="btn btn-wa pulse" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20a%20quote." rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Chat on WhatsApp</a>
         </div>
-        <div class="visit">
-          <div class="reveal">
-            <dl class="facts">
-              <div><dt>Showroom</dt><dd><address>AK Plaza, Bagalkot Road, Aminagad, Karnataka</address><small>Near Ayaan Motors Hero Showroom</small></dd></div>
-              <div><dt>Call</dt><dd><a href="tel:+918660775309">+91 86607 75309</a><br><a href="tel:+917619297476">+91 76192 97476</a></dd></div>
-              <div><dt>WhatsApp</dt><dd><a href="https://wa.me/918660775309" rel="noopener">+91 86607 75309</a></dd></div>
-              <div><dt>Email</dt><dd><a href="mailto:concreteworldamingad@gmail.com">concreteworldamingad@gmail.com</a></dd></div>
-              <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/concrete_world_aminagad/" rel="noopener">@concrete_world_aminagad</a></dd></div>
-            </dl>
-            <div class="map">
+
+        <div class="contact">
+          <div class="cards">
+            <a class="c-card reveal" href="tel:+918660775309"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Call</small>+91 86607 75309</span></a>
+            <a class="c-card reveal" href="tel:+917619297476"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Call</small>+91 76192 97476</span></a>
+            <a class="c-card wide-sm reveal" href="mailto:concreteworldamingad@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>Email</small>concreteworldamingad@gmail.com</span></a>
+            <a class="c-card reveal" href="https://wa.me/918660775309" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span><small>WhatsApp</small>+91 86607 75309</span></a>
+            <a class="c-card reveal" href="https://www.instagram.com/concrete_world_aminagad/" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg><span><small>Instagram</small>@concrete_world_aminagad</span></a>
+            <div class="c-card wide reveal"><svg aria-hidden="true"><use href="#i-pin"/></svg><address class="addr-block"><small>Showroom</small>AK Plaza, Bagalkot Road, Aminagad, Karnataka · Near Ayaan Motors Hero Showroom</address></div>
+            <div class="map reveal">
               <iframe title="Map showing Concrete World on Bagalkot Road, Aminagad" src="https://www.google.com/maps?q=Concrete%20World%2C%20AK%20Plaza%2C%20Bagalkot%20Road%2C%20Aminagad%2C%20Karnataka&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
-            <p class="map-actions"><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Concrete%20World%20AK%20Plaza%20Bagalkot%20Road%20Aminagad" rel="noopener">Get directions <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
           </div>
 
-          <div class="quote on-ink reveal">
-            <h3>Get your quote</h3>
-            <p>Fill this in and press send. WhatsApp opens with your message ready.</p>
+          <div class="form reveal">
+            <h3>Quick quote</h3>
             <form id="quote-form" action="https://wa.me/918660775309" method="get" novalidate>
               <div class="field-row">
-                <div class="field"><label for="q-name">Your name</label><input id="q-name" type="text" autocomplete="name" required></div>
-                <div class="field"><label for="q-phone">Phone number</label><input id="q-phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+                <div class="field"><label for="q-name">Name</label><input id="q-name" type="text" autocomplete="name" required></div>
+                <div class="field"><label for="q-phone">Phone</label><input id="q-phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
               </div>
               <div class="field">
-                <label for="q-category">What do you need?</label>
+                <label for="q-category">Category</label>
                 <select id="q-category">
-                  <option value="">Choose a category</option>
+                  <option value="">Choose</option>
                   <option>Cement &amp; Steel</option>
                   <option>Paints</option>
                   <option>Tiles</option>
@@ -353,9 +388,8 @@
                   <option>Help planning my build</option>
                 </select>
               </div>
-              <div class="field"><label for="q-details">Project details</label><textarea id="q-details" name="text" rows="3" placeholder="E.g. 50 bags of cement and 20 L exterior paint for a new house"></textarea></div>
+              <div class="field"><label for="q-details">Details</label><textarea id="q-details" name="text" rows="3" placeholder="E.g. 50 bags cement, 20 L exterior paint"></textarea></div>
               <button class="btn btn-wa btn-block" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Send on WhatsApp</button>
-              <p class="form-note">Prefer to talk? Call <a href="tel:+918660775309">+91 86607 75309</a>.</p>
             </form>
           </div>
         </div>
@@ -363,47 +397,35 @@
     </section>
   </main>
 
-  <footer class="site-footer on-ink">
+  <footer class="foot">
     <div class="wrap">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <a class="brand" href="/">
-            <svg class="mark" width="40" height="40" aria-hidden="true"><use href="#mark"/></svg>
-            <span><span class="wordmark">Concrete World</span><span class="kn" lang="kn">ಕಾಂಕ್ರೀಟ್ ವರ್ಲ್ಡ್</span></span>
-          </a>
-          <p class="tagline">Everything your building needs</p>
-        </div>
-        <div>
-          <h2>Visit</h2>
-          <p>AK Plaza, Bagalkot Road<br>Aminagad, Karnataka<br>Near Ayaan Motors Hero Showroom</p>
-        </div>
-        <div>
-          <h2>Contact</h2>
+      <div class="foot-top">
+        <a class="brand" href="/">
+          <svg class="mark" width="40" height="40" aria-hidden="true"><use href="#mark"/></svg>
+          <span><span class="wordmark">Concrete World</span><span class="kn" lang="kn">ಕಾಂಕ್ರೀಟ್ ವರ್ಲ್ಡ್</span></span>
+        </a>
+        <nav aria-label="Footer">
           <ul>
-            <li><a href="tel:+918660775309">+91 86607 75309</a></li>
-            <li><a href="tel:+917619297476">+91 76192 97476</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#how">Process</a></li>
+            <li><a href="#showroom">Showroom</a></li>
+            <li><a href="tel:+918660775309">Call</a></li>
             <li><a href="https://wa.me/918660775309" rel="noopener">WhatsApp</a></li>
-            <li><a href="mailto:concreteworldamingad@gmail.com">Email us</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2>Follow</h2>
-          <ul>
             <li><a href="https://www.instagram.com/concrete_world_aminagad/" rel="noopener">Instagram</a></li>
-            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Concrete%20World%20AK%20Plaza%20Bagalkot%20Road%20Aminagad" rel="noopener">Google Maps</a></li>
           </ul>
-        </div>
+        </nav>
       </div>
-      <div class="footer-bottom">
-        <span>© <span id="year">2026</span> Concrete World (Ayaan Hardware), Aminagad.</span>
+      <div class="foot-giant" aria-hidden="true"></div>
+      <div class="foot-bottom">
+        <span>© <span id="year">2026</span> Concrete World (Ayaan Hardware), Aminagad. Everything your building needs.</span>
         <a href="/partner/" rel="nofollow">Staff login</a>
       </div>
     </div>
   </footer>
 
   <div class="action-bar" aria-label="Quick contact">
-    <a class="btn btn-line" href="tel:+918660775309"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
-    <a class="btn btn-ink" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20a%20quote." rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+    <a class="btn btn-ghost" href="tel:+918660775309"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+    <a class="btn btn-light" href="https://wa.me/918660775309?text=Namaste%20Concrete%20World%2C%20I%20would%20like%20a%20quote." rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
   </div>
 </body>
 </html>
