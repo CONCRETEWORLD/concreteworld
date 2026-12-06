@@ -1,0 +1,26 @@
+rules_version = '2';
+
+// Concrete World rewards: only named staff accounts may read or change data.
+// To add a staff member: create their account in Firebase Console > Authentication,
+// add their email to the list below, then publish these rules.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isStaff() {
+      return request.auth != null
+        && request.auth.token.firebase.sign_in_provider == 'password'
+        && request.auth.token.email in [
+          'concreteworldamingad@gmail.com'
+        ];
+    }
+
+    match /artifacts/{appId}/public/data/{collection}/{docId} {
+      allow read, write: if isStaff() && collection in ['tokens', 'painters'];
+    }
+
+    // Everything else is closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

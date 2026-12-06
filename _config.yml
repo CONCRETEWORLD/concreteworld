@@ -1,0 +1,8 @@
+# GitHub Pages settings: keep build and config files off the public site.
+exclude:
+  - package.json
+  - package-lock.json
+  - node_modules
+  - firestore.rules
+  - firebase.json
+  - README.md
