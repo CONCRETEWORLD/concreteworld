@@ -707,10 +707,27 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after { transit
               radial-gradient(calc(var(--u) * .9) at top left, #0000 94%, currentColor) bottom right;
   background-size: calc(var(--u) * 2) calc(var(--u) * 2);
   background-repeat: no-repeat;
-  animation: cw-loader 1.5s infinite cubic-bezier(0.3, 1, 0, 1);
+  animation: cw-loader 6s infinite cubic-bezier(0.3, 1, 0, 1);
 }
 @keyframes cw-loader {
-  33% { inset: calc(var(--u) * -1); transform: rotate(0deg); }
-  66% { inset: calc(var(--u) * -1); transform: rotate(90deg); }
-  100% { inset: 0; transform: rotate(90deg); }
+  0%, 4% { inset: 0; transform: rotate(0deg); }
+  14%, 58% { inset: calc(var(--u) * -1); transform: rotate(0deg); }
+  72% { inset: calc(var(--u) * -1); transform: rotate(90deg); }
+  86%, 100% { inset: 0; transform: rotate(90deg); }
+}
+
+/* The four quadrants as the four pillars: brass callouts draw out while the loader is split */
+.v-call path { fill: none; stroke: var(--brass); stroke-width: 1; stroke-opacity: .75; stroke-dasharray: 100 100; stroke-dashoffset: 100; animation: vc-line 6s var(--ease) infinite; }
+.v-call text { font-family: var(--display); font-size: 12px; font-weight: 500; letter-spacing: .24em; fill: var(--stone); opacity: 0; animation: vc-text 6s ease infinite; }
+.v-call .n { fill: var(--brass); }
+.vc-2 path, .vc-2 text { animation-delay: .12s; }
+.vc-3 path, .vc-3 text { animation-delay: .24s; }
+.vc-4 path, .vc-4 text { animation-delay: .36s; }
+@keyframes vc-line { 0%, 10% { stroke-dashoffset: 100; } 22%, 50% { stroke-dashoffset: 0; } 60%, 100% { stroke-dashoffset: -100; } }
+@keyframes vc-text { 0%, 17% { opacity: 0; transform: translateY(4px); } 24%, 48% { opacity: 1; transform: none; } 56%, 100% { opacity: 0; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .v-call path { stroke-dashoffset: 0; }
+  .v-call text { opacity: 1; }
+  .cw-loader::before { inset: calc(var(--u) * -1); }
+}
 }
