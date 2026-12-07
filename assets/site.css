@@ -660,3 +660,23 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after { transit
 .tile .ph picture.ph-l { display: none; }
 [data-theme="light"] .tile .ph picture.ph-l { display: block; }
 [data-theme="light"] .tile .ph picture:has(+ picture.ph-l) { display: none; }
+
+/* v7: showroom — text panel beside the photo, nothing over the building */
+.frame { display: grid; grid-template-columns: minmax(340px, 5fr) 7fr; aspect-ratio: auto; min-height: 480px; background: var(--surface); border: 1px solid var(--line); }
+.frame::after, [data-theme="light"] .frame::after { display: none; }
+.frame picture { position: relative; inset: auto; grid-column: 2; grid-row: 1; overflow: hidden; min-height: 100%; }
+.frame img { object-position: 42% 50%; }
+.frame .over { position: relative; inset: auto; grid-column: 1; grid-row: 1; max-width: none; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(2rem, 4vw, 3.5rem); border-right: 1px solid var(--line); }
+.frame .over::before { content: ""; position: absolute; left: clamp(2rem, 4vw, 3.5rem); top: 0; width: 56px; height: 2px; background: var(--brass); }
+.frame h2 { margin: 1.2rem 0 .9rem; }
+.frame .addr { margin-bottom: 1.4rem; }
+.frame .badge-float { position: static; margin: 0 0 1.8rem; padding: .6rem .9rem; background: var(--tint); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+[data-theme="light"] .frame { background: #fff; border-color: rgba(26, 28, 30, .08); }
+[data-theme="light"] .frame .badge-float { background: #f6f4ef; box-shadow: none; }
+@media (max-width: 900px) {
+  .frame { grid-template-columns: 1fr; min-height: 0; }
+  .frame picture { grid-column: 1; grid-row: 1; aspect-ratio: 3 / 2; min-height: 0; }
+  .frame .over { grid-column: 1; grid-row: 2; border-right: 0; border-top: 1px solid var(--line); padding: 1.8rem 1.4rem 2rem; }
+  .frame .over::before { left: 1.4rem; }
+  .frame img { object-position: 50% 50%; }
+}
