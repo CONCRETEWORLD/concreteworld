@@ -737,3 +737,6 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after { transit
 .legal .updated { font-size: .85rem; }
 .legal-back { display: inline-flex; align-items: center; min-height: 44px; margin-top: 2.5rem; }
 .foot .brand { min-height: 44px; }
+/* AUDIT FIX [2.5 / UX 8.1]: verifiable reviews */
+.reviews-more { margin: 14px 0 0; display: flex; justify-content: center; }
+.reviews-more .btn { min-height: 44px; }
