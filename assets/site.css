@@ -598,3 +598,4 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after { transit
 .fg-units { display: flex; flex-wrap: wrap; justify-content: center; row-gap: .3rem; }
 .fg-units span { white-space: nowrap; }
 [data-theme="light"] .badge-float { background: rgba(255, 255, 255, .82); border-color: rgba(26, 28, 30, .1); box-shadow: 0 12px 30px -18px rgba(26, 28, 30, .4); }
+[data-theme="light"] .fg-lock i { color: #8a6424; }
