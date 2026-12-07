@@ -630,3 +630,33 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after { transit
 .tile .go { right: 1.05rem; bottom: 1.1rem; }
 [data-theme="light"] .tile .t-body { background: rgba(255, 255, 255, .72); }
 .tile .t-body .chips.logos span { background: var(--paper); }
+
+/* v6: photo on top, text band below — nothing overlaps the image */
+.tile { padding: 0; min-height: 300px; }
+.tile .ico, .tile .num { display: none; }
+.tile .ph { position: relative; inset: auto; z-index: 0; flex: 1 1 auto; min-height: 150px; border-radius: 0; }
+.tile .ph::after { display: none; }
+.tile .ph img { opacity: 1; position: absolute; inset: 0; }
+.tile .ph picture { display: block; height: 100%; }
+.tile:hover .ph img { opacity: 1; }
+[data-theme="light"] .tile .ph img { opacity: 1; }
+.tile .t-body { flex: none; margin: 0; padding: 1rem 3.4rem 1.1rem 1.2rem; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: var(--surface); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+[data-theme="light"] .tile .t-body { background: #fff; border-color: rgba(26, 28, 30, .08); box-shadow: none; }
+.tile.feature .t-body { background: linear-gradient(160deg, #1f2124, #151719); }
+[data-theme="light"] .tile.feature .t-body { background: #fff; }
+.tile .t-body h3 { font-size: 1.35rem; }
+.tile.wide .t-body h3 { font-size: 1.55rem; }
+.tile .go { right: 1rem; bottom: 1rem; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-theme="light"] .tile .go { background: transparent; }
+@media (max-width: 600px) {
+  .tile { min-height: 0; }
+  .tile .ph { min-height: 120px; }
+  .tile.wide .ph { min-height: 170px; }
+  .tile .t-body { padding: .7rem 2.6rem .8rem .85rem; margin: 0; border-radius: 0; }
+  .tile .t-body h3 { font-size: 1.05rem; }
+  .tile.wide .t-body h3 { font-size: 1.25rem; }
+  .tile .go { right: .6rem; bottom: .7rem; }
+}
+.tile .ph picture.ph-l { display: none; }
+[data-theme="light"] .tile .ph picture.ph-l { display: block; }
+[data-theme="light"] .tile .ph picture:has(+ picture.ph-l) { display: none; }
