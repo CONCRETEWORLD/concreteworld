@@ -157,6 +157,39 @@
   };
   if (schemeMq.addEventListener) schemeMq.addEventListener('change', onScheme);
 
+  // Hero emblem: category icons follow the rotating word under the headline
+  var icons = document.querySelectorAll('.v-ic');
+  var wordList = document.querySelector('.rotator .list');
+  if (icons.length) {
+    var current = -1;
+    var show = function (i) {
+      if (i === current) return;
+      icons.forEach(function (g, k) {
+        if (k === i) { g.classList.remove('out', 'reset'); g.classList.add('on'); }
+        else if (g.classList.contains('on')) { g.classList.remove('on'); g.classList.add('out'); }
+      });
+      current = i;
+    };
+    icons.forEach(function (g) {
+      g.addEventListener('transitionend', function (e) {
+        if (e.propertyName !== 'opacity' || !g.classList.contains('out')) return;
+        g.classList.add('reset'); g.classList.remove('out');
+        void g.getBoundingClientRect();
+        g.classList.remove('reset');
+      });
+    });
+    var anim = wordList && wordList.getAnimations ? wordList.getAnimations()[0] : null;
+    if (reduce || !anim) { show(0); }
+    else {
+      var slot = 14000 / icons.length;
+      var tick = function () {
+        var t = (Number(anim.currentTime) || 0) % 14000;
+        show(Math.floor((t + slot * 0.2) / slot) % icons.length);
+      };
+      tick(); setInterval(tick, 120);
+    }
+  }
+
   if (reduce || !finePointer) return;
 
   // ---------- Spotlight that follows the cursor on tiles ----------

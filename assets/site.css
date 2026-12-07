@@ -680,3 +680,17 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after { transit
   .frame .over::before { left: 1.4rem; }
   .frame img { object-position: 50% 50%; }
 }
+
+/* v8: hero emblem — category icons cycle in the centre, in step with the word rotator */
+.v-cell { fill: var(--bg); stroke: var(--brass); stroke-opacity: .55; stroke-width: 1.2; filter: drop-shadow(0 0 26px rgba(176, 141, 87, .45)); }
+.v-corners { fill: none; stroke: var(--brass); stroke-width: 3; }
+.v-icons { color: var(--brass); }
+.v-ic { opacity: 0; transform-box: fill-box; transform-origin: center; transform: scale(.35) rotate(-90deg); transition: opacity .45s ease, transform .8s var(--ease); }
+.v-ic.on { opacity: 1; transform: none; }
+.v-ic.out { opacity: 0; transform: scale(1.35); }
+.v-ic.reset { transition: none; }
+.no-js .v-ic:first-child { opacity: 1; transform: none; }
+[data-theme="light"] .v-cell { fill: #fff; filter: drop-shadow(0 10px 24px rgba(176, 141, 87, .35)); }
+@media (prefers-reduced-motion: reduce) {
+  .v-ic:first-child { opacity: 1; }
+}
