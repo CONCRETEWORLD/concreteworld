@@ -681,53 +681,29 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after { transit
   .frame img { object-position: 50% 50%; }
 }
 
-/* From Uiverse.io by bociKond - https://uiverse.io/bociKond/green-mayfly-76
-   MIT License, Copyright (c) https://10015.io/
-   Hero emblem centre: the loader takes the place of the logo's brass square.
-   Scoped as .cw-loader; sizes in --u (11.2px in the original) scale with the emblem. */
-.visual { container-type: inline-size; }
-.cw-loader-wrap { position: absolute; left: 50%; top: 50%; translate: -50% -50%; animation: pop 1s 1.6s var(--ease) both; }
-.cw-loader {
-  --u: 3.6cqi;
-  width: calc(var(--u) * 4);
-  height: calc(var(--u) * 4);
-  color: var(--brass);
-  position: relative;
-  background: radial-gradient(var(--u), currentColor 94%, #0000);
-  filter: drop-shadow(0 0 18px rgba(176, 141, 87, .45));
+/* Hero emblem centre: the logo's brass square splits into four quarters, each becomes
+   a pillar glyph (construction, materials, workmanship, trust), then they rejoin. */
+.v-mark { fill: var(--brass); }
+.v-sq, .vq, .vi { transform-box: fill-box; transform-origin: center; }
+.v-sq { animation: v-sq 7s var(--ease) infinite; }
+.vq { animation: v-q 7s var(--ease) infinite; }
+.vq-tl { --dx: -14px; --dy: -14px; } .vq-tr { --dx: 14px; --dy: -14px; }
+.vq-bl { --dx: -14px; --dy: 14px; }  .vq-br { --dx: 14px; --dy: 14px; }
+.vi { opacity: 0; animation: v-i 7s var(--ease) infinite; }
+.vq-tr, .vi-tr { animation-delay: .08s; } .vq-bl, .vi-bl { animation-delay: .16s; } .vq-br, .vi-br { animation-delay: .24s; }
+@keyframes v-sq { 0%, 8% { opacity: 1; } 9%, 87% { opacity: 0; } 88%, 100% { opacity: 1; } }
+@keyframes v-q {
+  0%, 8% { opacity: 0; transform: none; }
+  9% { opacity: 1; transform: none; }
+  20% { opacity: 1; transform: translate(var(--dx), var(--dy)) scale(.86) rotate(0deg); }
+  28%, 62% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(.3) rotate(45deg); }
+  70% { opacity: 1; transform: translate(var(--dx), var(--dy)) scale(.86) rotate(0deg); }
+  86% { opacity: 1; transform: none; }
+  88%, 100% { opacity: 0; transform: none; }
 }
-.cw-loader::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  background: radial-gradient(calc(var(--u) * .9) at bottom right, #0000 94%, currentColor) top left,
-              radial-gradient(calc(var(--u) * .9) at bottom left, #0000 94%, currentColor) top right,
-              radial-gradient(calc(var(--u) * .9) at top right, #0000 94%, currentColor) bottom left,
-              radial-gradient(calc(var(--u) * .9) at top left, #0000 94%, currentColor) bottom right;
-  background-size: calc(var(--u) * 2) calc(var(--u) * 2);
-  background-repeat: no-repeat;
-  animation: cw-loader 6s infinite cubic-bezier(0.3, 1, 0, 1);
+@keyframes v-i {
+  0%, 20% { opacity: 0; transform: scale(.3) rotate(-45deg); }
+  30%, 60% { opacity: 1; transform: none; }
+  68%, 100% { opacity: 0; transform: scale(.3) rotate(-45deg); }
 }
-@keyframes cw-loader {
-  0%, 4% { inset: 0; transform: rotate(0deg); }
-  14%, 58% { inset: calc(var(--u) * -1); transform: rotate(0deg); }
-  72% { inset: calc(var(--u) * -1); transform: rotate(90deg); }
-  86%, 100% { inset: 0; transform: rotate(90deg); }
-}
-
-/* The four quadrants as the four pillars: brass callouts draw out while the loader is split */
-.v-call path { fill: none; stroke: var(--brass); stroke-width: 1; stroke-opacity: .75; stroke-dasharray: 100 100; stroke-dashoffset: 100; animation: vc-line 6s var(--ease) infinite; }
-.v-call text { font-family: var(--display); font-size: 12px; font-weight: 500; letter-spacing: .24em; fill: var(--stone); opacity: 0; animation: vc-text 6s ease infinite; }
-.v-call .n { fill: var(--brass); }
-.vc-2 path, .vc-2 text { animation-delay: .12s; }
-.vc-3 path, .vc-3 text { animation-delay: .24s; }
-.vc-4 path, .vc-4 text { animation-delay: .36s; }
-@keyframes vc-line { 0%, 10% { stroke-dashoffset: 100; } 22%, 50% { stroke-dashoffset: 0; } 60%, 100% { stroke-dashoffset: -100; } }
-@keyframes vc-text { 0%, 17% { opacity: 0; transform: translateY(4px); } 24%, 48% { opacity: 1; transform: none; } 56%, 100% { opacity: 0; transform: none; } }
-@media (prefers-reduced-motion: reduce) {
-  .v-call path { stroke-dashoffset: 0; }
-  .v-call text { opacity: 1; }
-  .cw-loader::before { inset: calc(var(--u) * -1); }
-}
-}
+@media (prefers-reduced-motion: reduce) { .v-sq { opacity: 1; } .vq, .vi { opacity: 0; } }
