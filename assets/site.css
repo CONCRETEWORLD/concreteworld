@@ -359,3 +359,35 @@ a.c-card:hover { border-color: var(--line-2); transform: translateY(-3px); }
 .addr-block { font-style: normal; font-weight: 600; line-height: 1.4; }
 .addr-block small { display: block; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-bottom: .25rem; font-weight: 600; }
 .pills { list-style: none; margin: 0; padding: 0; }
+
+/* ---------- Photography layers (generated art, dark + brass) ---------- */
+.ph { position: absolute; inset: 0; z-index: -3; overflow: hidden; border-radius: inherit; pointer-events: none; }
+.ph img { display: block; width: 100%; height: 100%; object-fit: cover; opacity: .66; transform: scale(1.04); transition: transform 1.2s var(--ease), opacity .6s, filter 1.6s var(--ease) .15s; }
+.ph::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14, 15, 16, .15) 0%, rgba(14, 15, 16, .35) 42%, rgba(14, 15, 16, .94) 100%); }
+.tile { min-height: 270px; }
+.tile.wide .ph::after { background: linear-gradient(90deg, rgba(14, 15, 16, .94) 0%, rgba(14, 15, 16, .6) 45%, rgba(14, 15, 16, .08) 100%); }
+.tile:hover .ph img { transform: scale(1.12); opacity: .9; }
+.tile .ico, .tile .go { background: rgba(14, 15, 16, .45); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.tile .chips span { background: rgba(14, 15, 16, .5); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+/* "develops" from a grey print to full colour as it scrolls in */
+.js .reveal .ph img { filter: grayscale(1) contrast(1.15) brightness(.8); }
+.js .reveal.in .ph img { filter: none; }
+
+.statement { isolation: isolate; }
+.statement .ph img { width: 62%; margin-left: auto; opacity: .9; object-position: 50% 45%; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%); mask-image: linear-gradient(90deg, transparent 0%, #000 45%); }
+@media (max-width: 600px) { .statement .ph img { width: 100%; opacity: .45; } }
+.statement .ph::after { background: linear-gradient(100deg, rgba(21, 23, 25, 1) 0%, rgba(21, 23, 25, .92) 42%, rgba(21, 23, 25, .35) 62%, rgba(21, 23, 25, 0) 100%); }
+
+.cta-big { position: relative; isolation: isolate; overflow: hidden; padding: clamp(3.5rem, 9vw, 7rem) 1.5rem; border-radius: 28px; border: 1px solid var(--line); }
+.cta-big .ph img { opacity: .75; animation: kenburns 26s ease-in-out infinite alternate; }
+.cta-big .ph::after { background: radial-gradient(ellipse 70% 80% at 50% 50%, rgba(14, 15, 16, .62), rgba(14, 15, 16, .86) 80%); }
+@keyframes kenburns { from { transform: scale(1.04) translate(0, 0); } to { transform: scale(1.16) translate(-2%, -1.5%); } }
+
+@media (max-width: 600px) {
+  .tile { min-height: 200px; }
+  .tile.wide .ph::after { background: linear-gradient(180deg, rgba(14, 15, 16, .1) 0%, rgba(14, 15, 16, .5) 45%, rgba(14, 15, 16, .94) 100%); }
+  .cta-big { border-radius: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ph img, .js .reveal .ph img { transition: none; animation: none; filter: none; }
+}
