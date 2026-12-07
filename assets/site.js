@@ -114,6 +114,49 @@
   window.addEventListener('resize', onScroll);
   onScroll();
 
+  // Light / dark theme toggle
+  var themeBtn = document.querySelector('.theme-btn');
+  var themeMeta = document.querySelector('meta[name="theme-color"]');
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    if (themeMeta) themeMeta.setAttribute('content', t === 'light' ? '#F5F3EE' : '#0E0F10');
+    if (themeBtn) {
+      themeBtn.setAttribute('aria-label', t === 'light' ? 'Switch to dark mode' : 'Switch to light mode');
+      themeBtn.setAttribute('aria-pressed', t === 'light' ? 'true' : 'false');
+    }
+  }
+  applyTheme(document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      try { localStorage.setItem('cw-theme', next); } catch (e) {}
+      if (document.startViewTransition && !reduce) {
+        var r = themeBtn.getBoundingClientRect();
+        var x = r.left + r.width / 2, y = r.top + r.height / 2;
+        var rad = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+        var vt = document.startViewTransition(function () { applyTheme(next); });
+        vt.ready.then(function () {
+          document.documentElement.animate(
+            { clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + rad + 'px at ' + x + 'px ' + y + 'px)'] },
+            { duration: 700, easing: 'cubic-bezier(.65,0,.35,1)', pseudoElement: '::view-transition-new(root)' }
+          );
+        }).catch(function () {});
+      } else {
+        var root = document.documentElement;
+        if (!reduce) root.classList.add('theme-fade');
+        applyTheme(next);
+        setTimeout(function () { root.classList.remove('theme-fade'); }, 600);
+      }
+    });
+  }
+  var schemeMq = window.matchMedia('(prefers-color-scheme: light)');
+  var onScheme = function (e) {
+    var saved = null;
+    try { saved = localStorage.getItem('cw-theme'); } catch (err) {}
+    if (saved !== 'light' && saved !== 'dark') applyTheme(e.matches ? 'light' : 'dark');
+  };
+  if (schemeMq.addEventListener) schemeMq.addEventListener('change', onScheme);
+
   if (reduce || !finePointer) return;
 
   // ---------- Spotlight that follows the cursor on tiles ----------
