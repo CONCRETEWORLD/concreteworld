@@ -681,29 +681,25 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after { transit
   .frame img { object-position: 50% 50%; }
 }
 
-/* Hero emblem centre: the logo's brass square splits into four quarters, each becomes
-   a pillar glyph (construction, materials, workmanship, trust), then they rejoin. */
-.v-mark { fill: var(--brass); }
-.v-sq, .vq, .vi { transform-box: fill-box; transform-origin: center; }
-.v-sq { animation: v-sq 7s var(--ease) infinite; }
-.vq { animation: v-q 7s var(--ease) infinite; }
-.vq-tl { --dx: -14px; --dy: -14px; } .vq-tr { --dx: 14px; --dy: -14px; }
-.vq-bl { --dx: -14px; --dy: 14px; }  .vq-br { --dx: 14px; --dy: 14px; }
-.vi { opacity: 0; animation: v-i 7s var(--ease) infinite; }
-.vq-tr, .vi-tr { animation-delay: .08s; } .vq-bl, .vi-bl { animation-delay: .16s; } .vq-br, .vi-br { animation-delay: .24s; }
-@keyframes v-sq { 0%, 8% { opacity: 1; } 9%, 87% { opacity: 0; } 88%, 100% { opacity: 1; } }
-@keyframes v-q {
-  0%, 8% { opacity: 0; transform: none; }
-  9% { opacity: 1; transform: none; }
-  20% { opacity: 1; transform: translate(var(--dx), var(--dy)) scale(.86) rotate(0deg); }
-  28%, 62% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(.3) rotate(45deg); }
-  70% { opacity: 1; transform: translate(var(--dx), var(--dy)) scale(.86) rotate(0deg); }
-  86% { opacity: 1; transform: none; }
-  88%, 100% { opacity: 0; transform: none; }
-}
-@keyframes v-i {
-  0%, 20% { opacity: 0; transform: scale(.3) rotate(-45deg); }
-  30%, 60% { opacity: 1; transform: none; }
-  68%, 100% { opacity: 0; transform: scale(.3) rotate(-45deg); }
-}
-@media (prefers-reduced-motion: reduce) { .v-sq { opacity: 1; } .vq, .vi { opacity: 0; } }
+/* From Uiverse.io by fanishah - https://uiverse.io/fanishah/funny-cow-54
+   MIT License, Copyright (c) 2023 Uiverse.io
+   Adapted: the four tiles are the logo's brass square. It holds whole, splits, the tiles
+   travel the four corners (the original loader's path and easing) showing the four
+   pillars - construction, materials, trust, workmanship - then rejoin as the square. */
+.visual { container-type: inline-size; }
+.cw-blocks { --t: 7.65cqi; position: absolute; left: 50%; top: 50%; width: calc(var(--t) * 2); height: calc(var(--t) * 2); translate: -50% -50%; filter: drop-shadow(0 0 22px rgba(176, 141, 87, .55)); animation: pop 1s 1.6s var(--ease) both; }
+.cw-t { position: absolute; width: var(--t); height: var(--t); animation: 4.8s cubic-bezier(.6, .01, .4, 1) infinite; }
+.cw-t1 { top: 0; left: 0; z-index: 1; animation-name: cw-t1; }
+.cw-t2 { top: 0; right: 0; animation-name: cw-t2; }
+.cw-t3 { bottom: 0; right: 0; z-index: 1; animation-name: cw-t3; }
+.cw-t4 { bottom: 0; left: 0; animation-name: cw-t4; }
+.cw-ti { display: grid; place-items: center; width: 100%; height: 100%; background: var(--brass); animation: cw-ti 4.8s cubic-bezier(.6, .01, .4, 1) infinite; }
+.visual .cw-g { display: block; width: 52%; height: 52%; overflow: hidden; fill: #1a1c1e; opacity: 0; animation: cw-glyph 4.8s ease infinite; }
+.cw-base { position: absolute; inset: 0; background: var(--brass); animation: cw-base 4.8s linear infinite; }
+@keyframes cw-base { 0%, 17% { opacity: 1; } 19%, 83% { opacity: 0; } 85%, 100% { opacity: 1; } }
+@keyframes cw-ti { 0%, 18% { transform: scale(1.025); border-radius: 0; } 26%, 76% { transform: scale(.84); border-radius: 3px; } 84%, 100% { transform: scale(1.025); border-radius: 0; } }
+@keyframes cw-glyph { 0%, 20% { opacity: 0; } 30%, 72% { opacity: .82; } 80%, 100% { opacity: 0; } }
+@keyframes cw-t1 { 0%, 22% { transform: translate(0, 0); } 36% { transform: translate(0, var(--t)); } 50% { transform: translate(var(--t), var(--t)); } 64% { transform: translate(var(--t), 0); } 78%, 100% { transform: translate(0, 0); } }
+@keyframes cw-t2 { 0%, 22% { transform: translate(0, 0); } 36% { transform: translate(calc(var(--t) * -1), 0); } 50% { transform: translate(calc(var(--t) * -1), var(--t)); } 64% { transform: translate(0, var(--t)); } 78%, 100% { transform: translate(0, 0); } }
+@keyframes cw-t3 { 0%, 22% { transform: translate(0, 0); } 36% { transform: translate(0, calc(var(--t) * -1)); } 50% { transform: translate(calc(var(--t) * -1), calc(var(--t) * -1)); } 64% { transform: translate(calc(var(--t) * -1), 0); } 78%, 100% { transform: translate(0, 0); } }
+@keyframes cw-t4 { 0%, 22% { transform: translate(0, 0); } 36% { transform: translate(var(--t), 0); } 50% { transform: translate(var(--t), calc(var(--t) * -1)); } 64% { transform: translate(0, calc(var(--t) * -1)); } 78%, 100% { transform: translate(0, 0); } }
