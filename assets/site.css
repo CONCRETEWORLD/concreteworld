@@ -599,3 +599,34 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after { transit
 .fg-units span { white-space: nowrap; }
 [data-theme="light"] .badge-float { background: rgba(255, 255, 255, .82); border-color: rgba(26, 28, 30, .1); box-shadow: 0 12px 30px -18px rgba(26, 28, 30, .4); }
 [data-theme="light"] .fg-lock i { color: #8a6424; }
+
+/* v5: hero descenders, header Kannada, tile text panels, footer wordmark fit */
+.hero h1 .ln { padding-bottom: .2em; margin-bottom: -.14em; }
+.hero h1 .outline { padding-bottom: .2em; margin-bottom: -.2em; }
+.hdr .brand .kn { font-size: 1.12rem; line-height: 1.15; margin-top: 2px; color: var(--mist); }
+.hdr .brand .wordmark { font-size: .78rem; letter-spacing: .32em; }
+@media (max-width: 600px) {
+  .hdr .brand .kn { font-size: .98rem; }
+  .hdr .brand .wordmark { font-size: .7rem; letter-spacing: .24em; }
+}
+.tile .t-body { margin-top: auto; align-self: stretch; padding: .85rem 3.6rem .9rem 1rem; margin-left: -.4rem; margin-right: -.4rem; margin-bottom: -.4rem; border-radius: 16px; background: rgba(14, 15, 16, .58); border: 1px solid rgba(237, 234, 228, .1); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); }
+.tile .t-body h3 { margin-top: 0; padding-top: 0; padding-right: 0; }
+.tile .t-body p { margin-top: .35rem; }
+.tile .t-body .chips { margin-top: .65rem; }
+.tile .t-body .chips span { background: rgba(237, 234, 228, .08); }
+.tile .go { z-index: 1; }
+[data-theme="light"] .tile .t-body { background: rgba(255, 255, 255, .78); border-color: rgba(26, 28, 30, .08); box-shadow: 0 10px 30px -18px rgba(26, 28, 30, .35); }
+[data-theme="light"] .tile .t-body .chips span { background: #f3f1ec; }
+[data-theme="light"] .tile .t-body .chips.logos span { background: #fff; box-shadow: 0 0 0 1px rgba(26, 28, 30, .08); }
+.tile .t-body .chips.logos span { box-shadow: 0 0 0 1px rgba(26, 28, 30, .06); }
+@media (max-width: 600px) {
+  .tile .t-body { padding: .6rem 2.8rem .65rem .7rem; margin: auto -.35rem -.35rem; border-radius: 13px; }
+}
+.foot .wrap { container-type: inline-size; }
+.foot-giant { font-size: 9.6cqi; letter-spacing: .02em; overflow: hidden; }
+.tile .t-body { padding-right: 2.9rem; }
+.tile:not(.wide) .t-body .chips.logos span { height: 30px; padding: 0 .55rem; }
+.tile:not(.wide) .t-body .chips.logos { gap: .3rem; }
+.tile .go { right: 1.05rem; bottom: 1.1rem; }
+[data-theme="light"] .tile .t-body { background: rgba(255, 255, 255, .72); }
+.tile .t-body .chips.logos span { background: var(--paper); }
