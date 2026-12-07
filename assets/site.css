@@ -15,6 +15,7 @@
   --surface: #151719;
   --surface-2: #1c1f22;
   --stone: #edeae4;
+  --paper: #faf9f6;
   --mist: #d8d4cb;
   --muted: #a3a8ad;
   --dim: #6f757b;
@@ -137,8 +138,9 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 /* Marquee */
 .marquee { border-block: 1px solid var(--line); padding: 1.6rem 0; overflow: hidden; display: flex; user-select: none; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
 .marquee ul { list-style: none; margin: 0; padding: 0; display: flex; flex: none; gap: 3.5rem; padding-right: 3.5rem; animation: marquee 38s linear infinite; }
-.marquee li { font-family: var(--display); font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 2rem); letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; display: flex; align-items: center; gap: 3.5rem; color: var(--muted); }
-.marquee li::after { content: ""; width: 8px; height: 8px; background: var(--brass); flex: none; }
+.marquee { padding: 1.4rem 0; }
+.marquee ul { gap: 1rem; padding-right: 1rem; }
+.marquee li { display: flex; align-items: center; justify-content: center; flex: none; height: 84px; min-width: 176px; padding: 0 1.8rem; border-radius: 16px; background: var(--paper); box-shadow: inset 0 0 0 1px rgba(26, 28, 30, .06), 0 10px 30px -18px rgba(0, 0, 0, .8); }
 .marquee:hover ul { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-100%); } }
 
@@ -390,4 +392,17 @@ a.c-card:hover { border-color: var(--line-2); transform: translateY(-3px); }
 }
 @media (prefers-reduced-motion: reduce) {
   .ph img, .js .reveal .ph img { transition: none; animation: none; filter: none; }
+}
+
+/* ---------- Brand logos (official artwork, original colours, on light cards) ---------- */
+.lg { display: block; width: auto; max-width: 100%; }
+.marquee .lg-xs { height: 22px; } .marquee .lg-s { height: 28px; } .marquee .lg-m { height: 38px; } .marquee .lg-l { height: 52px; }
+.tile .chips.logos { gap: .4rem; }
+.tile .chips.logos span { display: inline-flex; align-items: center; height: 34px; padding: 0 .75rem; border-radius: 10px; background: var(--paper); border: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.chips.logos .lg-xs { height: 11px; } .chips.logos .lg-s { height: 14px; } .chips.logos .lg-m { height: 19px; } .chips.logos .lg-l { height: 26px; }
+@media (max-width: 600px) {
+  .marquee li { height: 64px; min-width: 132px; padding: 0 1.2rem; border-radius: 12px; }
+  .marquee .lg-xs { height: 16px; } .marquee .lg-s { height: 21px; } .marquee .lg-m { height: 29px; } .marquee .lg-l { height: 40px; }
+  .tile .chips.logos span { height: 28px; padding: 0 .55rem; }
+  .chips.logos .lg-xs { height: 9px; } .chips.logos .lg-s { height: 11px; } .chips.logos .lg-m { height: 15px; } .chips.logos .lg-l { height: 21px; }
 }
