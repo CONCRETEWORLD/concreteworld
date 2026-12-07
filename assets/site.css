@@ -681,16 +681,36 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after { transit
   .frame img { object-position: 50% 50%; }
 }
 
-/* v8: hero emblem — category icons cycle in the centre, in step with the word rotator */
-.v-cell { fill: var(--bg); stroke: var(--brass); stroke-opacity: .55; stroke-width: 1.2; filter: drop-shadow(0 0 26px rgba(176, 141, 87, .45)); }
-.v-corners { fill: none; stroke: var(--brass); stroke-width: 3; }
-.v-icons { color: var(--brass); }
-.v-ic { opacity: 0; transform-box: fill-box; transform-origin: center; transform: scale(.35) rotate(-90deg); transition: opacity .45s ease, transform .8s var(--ease); }
-.v-ic.on { opacity: 1; transform: none; }
-.v-ic.out { opacity: 0; transform: scale(1.35); }
-.v-ic.reset { transition: none; }
-.no-js .v-ic:first-child { opacity: 1; transform: none; }
-[data-theme="light"] .v-cell { fill: #fff; filter: drop-shadow(0 10px 24px rgba(176, 141, 87, .35)); }
-@media (prefers-reduced-motion: reduce) {
-  .v-ic:first-child { opacity: 1; }
+/* From Uiverse.io by bociKond - https://uiverse.io/bociKond/green-mayfly-76
+   MIT License, Copyright (c) https://10015.io/
+   Hero emblem centre: the loader takes the place of the logo's brass square.
+   Scoped as .cw-loader; sizes in --u (11.2px in the original) scale with the emblem. */
+.visual { container-type: inline-size; }
+.cw-loader-wrap { position: absolute; left: 50%; top: 50%; translate: -50% -50%; animation: pop 1s 1.6s var(--ease) both; }
+.cw-loader {
+  --u: 3.6cqi;
+  width: calc(var(--u) * 4);
+  height: calc(var(--u) * 4);
+  color: var(--brass);
+  position: relative;
+  background: radial-gradient(var(--u), currentColor 94%, #0000);
+  filter: drop-shadow(0 0 18px rgba(176, 141, 87, .45));
+}
+.cw-loader::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(calc(var(--u) * .9) at bottom right, #0000 94%, currentColor) top left,
+              radial-gradient(calc(var(--u) * .9) at bottom left, #0000 94%, currentColor) top right,
+              radial-gradient(calc(var(--u) * .9) at top right, #0000 94%, currentColor) bottom left,
+              radial-gradient(calc(var(--u) * .9) at top left, #0000 94%, currentColor) bottom right;
+  background-size: calc(var(--u) * 2) calc(var(--u) * 2);
+  background-repeat: no-repeat;
+  animation: cw-loader 1.5s infinite cubic-bezier(0.3, 1, 0, 1);
+}
+@keyframes cw-loader {
+  33% { inset: calc(var(--u) * -1); transform: rotate(0deg); }
+  66% { inset: calc(var(--u) * -1); transform: rotate(90deg); }
+  100% { inset: 0; transform: rotate(90deg); }
 }
