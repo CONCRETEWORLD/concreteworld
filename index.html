@@ -33,9 +33,9 @@
   <link rel="preload" href="/assets/fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/jost-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css?v=nd13">
-  <script src="/assets/theme-init.js?v=nd13"></script>
-  <script src="/assets/site.js?v=nd13" defer></script>
+  <link rel="stylesheet" href="/assets/site.css?v=nd14">
+  <script src="/assets/theme-init.js?v=nd14"></script>
+  <script src="/assets/site.js?v=nd14" defer></script>
 
   <script type="application/ld+json">
   {
@@ -400,8 +400,15 @@
             <a class="c-card reveal" href="https://wa.me/918660775309" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span><small>WhatsApp</small>+91 86607 75309</span></a>
             <a class="c-card reveal" href="https://www.instagram.com/concrete_world_aminagad/" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg><span><small>Instagram</small>@concrete_world_aminagad</span></a>
             <div class="c-card wide reveal"><svg aria-hidden="true"><use href="#i-pin"/></svg><address class="addr-block"><small>Showroom</small>AK Plaza, Bagalkot Road, Aminagad, Karnataka · Near Ayaan Motors Hero Showroom</address></div>
-            <div class="map reveal">
-              <iframe title="Map showing Concrete World on Bagalkot Road, Aminagad" src="https://www.google.com/maps?q=Concrete%20World%2C%20AK%20Plaza%2C%20Bagalkot%20Road%2C%20Aminagad%2C%20Karnataka&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="map reveal" data-map-src="https://www.google.com/maps?q=Concrete%20World%2C%20AK%20Plaza%2C%20Bagalkot%20Road%2C%20Aminagad%2C%20Karnataka&amp;output=embed">
+              <div class="map-ph">
+                <svg aria-hidden="true"><use href="#i-pin"/></svg>
+                <p>The map is provided by Google and loads only when you ask for it.</p>
+                <div class="map-act">
+                  <button class="btn btn-ghost btn-sm map-load" type="button">Show map</button>
+                  <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Concrete%20World%20AK%20Plaza%20Bagalkot%20Road%20Aminagad" rel="noopener">Open in Google Maps</a>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -409,8 +416,8 @@
             <h3>Quick quote</h3>
             <form id="quote-form" action="https://wa.me/918660775309" method="get" novalidate>
               <div class="field-row">
-                <div class="field"><label for="q-name">Name</label><input id="q-name" type="text" autocomplete="name" required></div>
-                <div class="field"><label for="q-phone">Phone</label><input id="q-phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+                <div class="field"><label for="q-name">Name</label><input id="q-name" type="text" autocomplete="name" maxlength="60" required aria-describedby="q-name-err"><p class="field-err" id="q-name-err" hidden></p></div>
+                <div class="field"><label for="q-phone">Phone</label><input id="q-phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="16" required aria-describedby="q-phone-err"><p class="field-err" id="q-phone-err" hidden></p></div>
               </div>
               <div class="field">
                 <label for="q-category">Category</label>
@@ -426,8 +433,9 @@
                   <option>Help planning my build</option>
                 </select>
               </div>
-              <div class="field"><label for="q-details">Details</label><textarea id="q-details" name="text" rows="3" placeholder="E.g. 50 bags cement, 20 L exterior paint"></textarea></div>
+              <div class="field"><label for="q-details">Details</label><textarea id="q-details" name="text" rows="3" maxlength="500" placeholder="E.g. 50 bags cement, 20 L exterior paint"></textarea></div>
               <button class="btn btn-wa btn-block" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Send on WhatsApp</button>
+              <p class="form-note">This opens WhatsApp with your message ready to send. Nothing you type here is stored on this website. <a href="/privacy/">Privacy</a></p>
             </form>
           </div>
         </div>
@@ -461,7 +469,7 @@
       </div>
       <div class="foot-bottom">
         <span>© <span id="year">2026</span> Concrete World (Ayaan Hardware), Aminagad. Everything your building needs.</span>
-        <a href="/partner/" rel="nofollow">Staff login</a>
+        <span class="foot-links"><a href="/privacy/">Privacy &amp; terms</a><a href="/partner/" rel="nofollow">Staff login</a></span>
       </div>
     </div>
   </footer>

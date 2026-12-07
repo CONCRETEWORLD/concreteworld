@@ -24,18 +24,71 @@
   }
 
   // ---------- Quote form -> WhatsApp ----------
+  // AUDIT FIX [2.4 / UX 1.3, 1.5, 5.2, 7.3]: specific, visible form errors
   var form = document.getElementById('quote-form');
   if (form) {
+    var field = function (id) { return document.getElementById(id); };
+    var setErr = function (id, msg) {
+      var input = field(id), out = field(id + '-err');
+      if (!input || !out) return;
+      if (msg) { out.textContent = msg; out.hidden = false; input.setAttribute('aria-invalid', 'true'); }
+      else { out.textContent = ''; out.hidden = true; input.removeAttribute('aria-invalid'); }
+    };
+    var cleanPhone = function (raw) {
+      var d = raw.replace(/\D/g, '');
+      if (d.length === 12 && d.indexOf('91') === 0) d = d.slice(2);
+      else if (d.length === 11 && d.charAt(0) === '0') d = d.slice(1);
+      return /^[6-9]\d{9}$/.test(d) ? d : '';
+    };
+    ['q-name', 'q-phone'].forEach(function (id) {
+      var el = field(id);
+      if (el) el.addEventListener('input', function () { if (el.getAttribute('aria-invalid')) setErr(id, ''); });
+    });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
-      var name = v('q-name'), phone = v('q-phone'), cat = v('q-category'), details = v('q-details');
-      if (!name || !phone) { document.getElementById(name ? 'q-phone' : 'q-name').focus(); return; }
+      var v = function (id) { var el = field(id); return el ? el.value.trim() : ''; };
+      var name = v('q-name'), rawPhone = v('q-phone'), cat = v('q-category'), details = v('q-details');
+      var phone = cleanPhone(rawPhone), first = null;
+      if (!name) { setErr('q-name', 'Please enter your name.'); first = first || 'q-name'; } else setErr('q-name', '');
+      if (!rawPhone) { setErr('q-phone', 'Please enter your mobile number.'); first = first || 'q-phone'; }
+      else if (!phone) { setErr('q-phone', 'Please enter a 10-digit mobile number, like 98450 12345.'); first = first || 'q-phone'; }
+      else setErr('q-phone', '');
+      if (first) { field(first).focus(); return; }
       var lines = ['Namaste Concrete World, I would like a quote.', '', 'Name: ' + name, 'Phone: ' + phone];
       if (cat) lines.push('Category: ' + cat);
       if (details) lines.push('Details: ' + details);
       window.location.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
     });
+  }
+
+  // AUDIT FIX [9.1]: Google Maps loads only when the visitor asks for it
+  var mapBox = document.querySelector('.map[data-map-src]');
+  if (mapBox) {
+    var loadBtn = mapBox.querySelector('.map-load');
+    if (loadBtn) loadBtn.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.title = 'Map showing Concrete World on Bagalkot Road, Aminagad';
+      f.src = mapBox.getAttribute('data-map-src');
+      f.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+      f.setAttribute('allowfullscreen', '');
+      mapBox.replaceChildren(f);
+      f.focus();
+    });
+  }
+
+  // AUDIT FIX [2.2 / UX 2.1]: highlight the section you are reading in the main nav
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#site-nav a[href^="#"]'));
+  if (navLinks.length && 'IntersectionObserver' in window) {
+    var byId = {};
+    navLinks.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        navLinks.forEach(function (a) { a.removeAttribute('aria-current'); });
+        var a = byId[en.target.id]; if (a) a.setAttribute('aria-current', 'true');
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    Object.keys(byId).forEach(function (id) { var sec = document.getElementById(id); if (sec) spy.observe(sec); });
   }
 
   var y = document.getElementById('year');
