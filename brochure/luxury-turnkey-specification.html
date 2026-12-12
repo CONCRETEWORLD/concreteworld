@@ -27,12 +27,14 @@ svg{display:block}
 .foilrule{height:2px;background:var(--foil)}
 
 /* header */
-.top{background:var(--ivory);padding:18px 36px 14px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px}
+.top{background:var(--ivory);padding:14px 36px 12px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px}
 .bm{display:flex;align-items:center;gap:14px}
 .bm.l{justify-content:flex-end}
 .cwn{display:block;white-space:nowrap;font:500 17px/1.1 "Jost",Futura,"Century Gothic",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--navy)}
 .kn{display:block;margin-top:4px;font:500 11px/1.2 "Noto Sans Kannada",sans-serif;color:var(--mute)}
 .ayn{display:block;white-space:nowrap;font:600 25px/1 "Playfair Display",Georgia,serif;letter-spacing:.14em;color:var(--green)}
+.big{font-size:34px!important;letter-spacing:.16em!important}
+.ays.big2{font-size:12px;margin-top:6px;letter-spacing:.22em}
 .ays{display:block;margin-top:5px;font:600 9.5px/1 "Playfair Display",Georgia,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--slate)}
 .tag{display:block;margin-top:3px;font:italic 400 13.5px/1.1 var(--serif);color:var(--dgold)}
 .join{display:flex;flex-direction:column;align-items:center;gap:6px}
@@ -41,7 +43,8 @@ svg{display:block}
 
 .eng{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font:600 21px/1 var(--serif);letter-spacing:.06em;color:var(--dgold);box-shadow:inset 0 0 0 1px var(--gold),inset 0 0 0 4px var(--ivory),inset 0 0 0 5px rgba(176,141,87,.45);flex:none}
 .enm{display:block;white-space:nowrap;font:600 21px/1 "Playfair Display",Georgia,serif;color:var(--navy)}
-.hl{margin-top:12px;padding:12px 0 2px;border-top:1px solid var(--hair)}
+.hl{margin:14px -58px 0;padding:14px 58px 16px;background:linear-gradient(180deg,#F5EFE3,#EDE3D0);border-top:1px solid rgba(176,141,87,.55);border-bottom:1px solid rgba(176,141,87,.55);box-shadow:inset 0 3px 0 var(--ivory),inset 0 4px 0 rgba(176,141,87,.3),inset 0 -3px 0 var(--ivory),inset 0 -4px 0 rgba(176,141,87,.3)}
+.hl .ic{stroke:var(--dgold)}
 .hlh{text-align:center;color:var(--dgold);margin-bottom:10px}
 .hlg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 20px}
 .h{display:flex;gap:10px;align-items:flex-start}
@@ -54,7 +57,7 @@ h1{font:400 44px/1 var(--serif);margin:7px 0 0;letter-spacing:.01em}
 .sub{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:8px;font:italic 400 18px var(--serif);color:var(--mute)}
 .sub::before,.sub::after{content:"";width:46px;height:1px;background:var(--gold)}
 
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 46px;margin-top:12px;padding-top:12px;border-top:1px solid var(--hair)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 46px;margin-top:16px}
 .cat+.cat{margin-top:12px}
 .cat h2{display:flex;align-items:center;gap:10px;margin:0 0 5px;color:var(--navy)}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:3px 0;border-bottom:1px solid var(--hair)}
@@ -129,7 +132,7 @@ footer p{font-size:11.5px;color:#4a4f55;line-height:1.6}
 
 <section class="page">
  <header class="top">
-  <div class="bm l"><svg width="58" height="58" viewBox="0 0 64 64"><path d="M6 30 32 8l26 22" fill="none" stroke="#2B3E4F" stroke-width="5" stroke-linejoin="round"/><path d="M16 28v28h14V28z" fill="#4F6B55"/><path d="M34 40h14v16H34z" fill="#C9973F"/></svg><div><span class="ayn">AYAAN</span><span class="ays">Infra &amp; Interiors</span><span class="tag">Turnkey homes · Amingad</span></div></div>
+  <div class="bm l"><svg width="74" height="74" viewBox="0 0 64 64"><path d="M6 30 32 8l26 22" fill="none" stroke="#2B3E4F" stroke-width="5" stroke-linejoin="round"/><path d="M16 28v28h14V28z" fill="#4F6B55"/><path d="M34 40h14v16H34z" fill="#C9973F"/></svg><div><span class="ayn big">AYAAN</span><span class="ays big2">Infra &amp; Interiors</span><span class="tag">Turnkey homes · Amingad</span></div></div>
   <div class="join"><i></i><span></span><i></i></div>
   <div class="bm"><div class="eng">AK</div><div><span class="enm">Er. Ameersuhel A Khan</span><span class="ays">B.E. Civil</span><span class="tag">Project engineer and proprietor</span></div></div>
  </header>
@@ -201,10 +204,10 @@ const br=["UltraTech","JSW","Kamadhenu","V-Guard","Birla Ultravolt","GM","Havell
 const hl=[
  ["bug","Anti-termite treatment","Chemical in all backfilling"],
  ["drop","DPC on plinth beam","Stops rising damp"],
- ["grid","Solid structural plan","e.g. 15 columns on a 30 × 40 site, incl. front elevation"],
- ["wall","Tie-beam compound walls","Tie beam below, short columns at set spacing"],
- ["pipe","Zero-damage plinth beam","SWR laid before casting, never broken"],
- ["bulb","Elevation lights, amenities","Facade lighting; AC, chimney, UPS, fridge, geyser points"]];
+ ["grid","Solid structural plan","e.g. 15 columns on a 30 × 40 site, incl. front elevation walls"],
+ ["wall","Tie-beam compound walls","Tie beam below, short columns"],
+ ["pipe","Zero-damage plinth beam","SWR laid before casting"],
+ ["bulb","Elevation lights, amenities","Facade lights; all power points"]];
 document.getElementById('hl').innerHTML=hl.map(([i,t,d])=>`<div class="h"><svg class="ic"><use href="#i-${i}"/></svg><div><h4>${t}</h4><p>${d}</p></div></div>`).join('');
 const fit=()=>document.documentElement.style.setProperty('--z',Math.min(1,(document.documentElement.clientWidth-24)/794));
 fit();addEventListener('resize',fit);
