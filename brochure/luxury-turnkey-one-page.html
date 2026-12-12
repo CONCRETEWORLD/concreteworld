@@ -4,70 +4,57 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Luxury Turnkey Package one-pager</title>
-<meta name="claude:search" content="A single A4 page summarising a luxury turnkey home construction package, set in navy, cream and gold with an elegant serif headline. It lists structure, electrical, plumbing, doors, windows and finish specifications in short precise rows, two free items, a four-stage process, warranties, specified brands and contact details. A print flyer or spec sheet.">
+<meta name="claude:search" content="A single A4 luxury presentation page for a turnkey home construction package, in deep navy with gold line work, framed like an invitation. It shows a drawn home elevation, two free inclusions, six short promises with gold icons, a four-step process, specified brands and contact details.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--desk:light-dark(#e7e1d6,#0f131c);--navy:#1E2A44;--navy2:#2A3858;--cream:#F3EEE4;--paper:#FBF8F2;--gold:#B8945A;--dgold:#8A6D3B;--coral:#E5584F;--line:#e2d9c8;--txt:#3a4357;--serif:"Cormorant Garamond",Georgia,serif;--sans:Montserrat,"Helvetica Neue",Arial,sans-serif}
+:root{color-scheme:light dark;--desk:light-dark(#e7e1d6,#0b0f18);--navy:#1E2A44;--navy2:#2A3858;--cream:#F3EEE4;--gold:#B8945A;--lgold:#D9BD8C;--coral:#E5584F;--soft:rgba(243,238,228,.74);--serif:"Cormorant Garamond",Georgia,serif;--sans:Montserrat,"Helvetica Neue",Arial,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--desk);font:12.5px/1.45 var(--sans);color:var(--navy);padding:24px 12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.page{width:794px;height:1123px;margin:0 auto;position:relative;overflow:hidden;background:var(--paper);box-shadow:0 18px 50px rgba(10,15,30,.22);zoom:var(--z,1);display:flex;flex-direction:column}
+body{background:var(--desk);font:13px/1.55 var(--sans);color:var(--cream);padding:24px 12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:794px;height:1123px;margin:0 auto;position:relative;overflow:hidden;background:radial-gradient(120% 70% at 50% 38%,#26355a 0%,#1E2A44 55%,#18223a 100%);box-shadow:0 18px 50px rgba(10,15,30,.3);zoom:var(--z,1);text-align:center;padding:44px 64px 0}
+.page::before,.page::after{content:"";position:absolute;pointer-events:none;border:1px solid var(--gold)}
+.page::before{inset:18px}
+.page::after{inset:23px;border-color:rgba(184,148,90,.35)}
 h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.05}
 p{margin:0}
 svg{display:block}
-.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.free{display:inline-block;background:var(--coral);color:#fff;font:600 12px/1 var(--sans);padding:5px 9px 4px;border-radius:2px}
+.ic{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
-.top{background:var(--navy);color:var(--cream);padding:20px 40px 20px;display:grid;grid-template-columns:1.3fr 1fr;gap:26px}
-.marks{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:1px solid rgba(184,148,90,.4)}
-.mk{display:flex;align-items:center;gap:10px;font-size:12.5px;line-height:1.3}
-.mk b{display:block;font:600 19px/1 var(--serif)}
-.mk small{color:rgba(243,238,228,.6);font-size:12px}
-.kick{font:600 12.5px var(--sans);color:var(--gold);margin-bottom:10px}
-h1{font-size:36px;line-height:1.02}
-.prom{margin-top:10px;font-size:13.5px;color:rgba(243,238,228,.82)}
-.std{margin-top:6px;font:500 italic 17px var(--serif);color:var(--gold)}
-.gifts{display:grid;gap:10px;align-content:center}
-.gift{border:1px solid var(--gold);background:var(--navy2);padding:9px 14px;display:grid;grid-template-columns:auto 1fr;gap:3px 14px;align-items:center}
-.gift .ic{width:32px;height:32px;color:var(--gold);grid-row:span 3;stroke-width:1.2}
-.gift .free{justify-self:start}
-.gift h3{font-size:20px;color:var(--cream)}
-.gift p{font-size:12px;color:rgba(243,238,228,.72)}
+.marks{display:flex;justify-content:center;align-items:center;gap:18px;font:500 13px/1.3 var(--sans);color:var(--soft)}
+.marks i{width:1px;height:34px;background:var(--gold);opacity:.6}
+.kick{margin-top:22px;font:500 italic 19px var(--serif);color:var(--lgold)}
+h1{font-size:46px;line-height:1.02;margin-top:8px;color:var(--cream)}
+h1 em{color:var(--lgold)}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:16px auto 0;color:var(--gold)}
+.orn::before,.orn::after{content:"";width:60px;height:1px;background:var(--gold)}
+.orn span{width:7px;height:7px;transform:rotate(45deg);border:1px solid var(--gold)}
+.prom{margin-top:12px;font-size:14px;color:var(--soft)}
+.hero{width:540px;margin:12px auto 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 
-.body{padding:14px 40px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 20px;flex:1}
-.blk h2{font:600 19px/1 var(--serif);display:flex;align-items:center;gap:8px;padding-bottom:7px;border-bottom:1px solid var(--gold);margin-bottom:2px}
-.blk h2 .ic{color:var(--dgold);width:20px;height:20px}
-.blk+.blk{margin-top:12px}
-dl{margin:0;display:grid;grid-template-columns:72px 1fr}
-dt,dd{margin:0;padding:3.5px 0;border-bottom:1px solid var(--line)}
-dt{font-weight:600;font-size:12px;color:var(--navy)}
-dd{color:var(--txt);font-size:12px;line-height:1.4}
-dd b{color:var(--coral);font-weight:600}
+.gifts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px;text-align:left}
+.gift{position:relative;border:1px solid var(--gold);background:linear-gradient(135deg,rgba(217,189,140,.14),rgba(42,56,88,.6));padding:16px 18px 15px 20px;display:flex;gap:16px;align-items:center}
+.gift .ic{color:var(--lgold);width:36px;height:36px}
+.gift .tag{position:absolute;top:-11px;left:18px;background:var(--coral);color:#fff;font:600 12px/1 var(--sans);letter-spacing:.04em;padding:6px 12px 5px}
+.gift h3{font-size:21px;white-space:nowrap;color:var(--cream)}
+.gift p{font-size:12.5px;color:var(--soft);margin-top:2px}
 
-.row{margin:12px 40px 0;display:grid;grid-template-columns:1.35fr 1fr;gap:24px;padding-top:14px;border-top:1px solid var(--gold)}
-.lab{font:600 12.5px var(--sans);color:var(--dgold);margin-bottom:8px}
-.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;position:relative}
-.tl::before{content:"";position:absolute;left:10px;right:10px;top:10px;height:1px;background:var(--gold)}
-.st .n{position:relative;width:21px;height:21px;border-radius:50%;background:var(--paper);border:1px solid var(--gold);display:grid;place-items:center;font:500 11.5px var(--sans);color:var(--dgold);margin-bottom:6px}
-.st h4{margin:0 0 2px;font:600 15px/1.1 var(--serif)}
-.st p{font-size:11.5px;color:var(--txt);line-height:1.35}
-.meds{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
-.med .c{width:58px;height:58px;margin:0 auto 5px;border-radius:50%;background:var(--navy);display:grid;place-items:center;align-content:center;box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--gold);color:var(--cream)}
-.med .c b{font:500 20px/1 var(--sans);color:var(--gold)}
-.med .c small{font-size:10.5px;opacity:.8}
-.med.f .c{background:var(--coral);box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--coral)}
-.med.f .c b{color:#fff;font:600 19px/1 var(--serif)}
-.med p{font-size:11.5px;line-height:1.3;color:var(--txt)}
-.brands{margin:10px 40px 4px;padding:10px 0 0;border-top:1px solid var(--line);font-size:12px;color:var(--txt);line-height:1.6}
-.brands b{color:var(--dgold);font-weight:600;margin-right:6px}
-.foot{margin-top:auto;padding-top:12px!important;background:var(--navy);color:var(--cream);padding:14px 40px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;font-size:12.5px}
-.foot .g{color:var(--gold);font-weight:600}
-.foot p{color:rgba(243,238,228,.85);line-height:1.55}
-.foot .nm{font:600 19px/1.1 var(--serif);color:var(--cream)}
-.note{font-size:11px;color:rgba(243,238,228,.55);margin-top:3px}
+.pill{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 30px;margin-top:26px}
+.pl .ic{color:var(--lgold);margin:0 auto 6px;width:26px;height:26px}
+.pl h4{margin:0 0 4px;font:600 18px/1.1 var(--serif);color:var(--cream)}
+.pl p{font-size:12.5px;line-height:1.5;color:var(--soft)}
+
+.steps{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:22px;padding:11px 0;white-space:nowrap;border-top:1px solid rgba(184,148,90,.4);border-bottom:1px solid rgba(184,148,90,.4);font:500 13px var(--sans);color:var(--cream)}
+.steps b{font:600 italic 17px/1 var(--serif);color:var(--lgold)}
+.steps span{display:inline-flex;align-items:baseline;gap:7px}.steps i{display:block;width:22px;height:1px;background:var(--gold);opacity:.7}
+.brands{margin-top:12px;white-space:nowrap;font-size:11.5px;line-height:1.7;letter-spacing:.02em;color:rgba(243,238,228,.62)}
+.foot{position:absolute;left:64px;right:64px;bottom:42px}
+.foot .nm{font:600 22px/1.1 var(--serif);color:var(--cream)}
+.foot .role{font-size:12.5px;color:var(--lgold);margin-top:2px}
+.foot .ct{margin-top:8px;font-size:12.5px;color:var(--soft)}
+.foot .ct span{color:var(--gold);margin:0 8px}
 @media print{@page{size:A4;margin:0}body{background:none;padding:0}.page{zoom:1!important;box-shadow:none;width:210mm;height:297mm}}
 </style>
 </head>
@@ -109,94 +96,106 @@ dd b{color:var(--coral);font-weight:600}
 </defs>
 </svg>
 <section class="page">
- <header class="top">
-  <div class="marks">
-   <div class="mk"><svg width="38" height="38" viewBox="0 0 40 40"><path d="M3 18L20 4l17 14v18H3z" fill="#4B6B53"/><path d="M13 32l7-17 7 17M15.6 26h8.8" stroke="#F3EEE4" stroke-width="2.2" fill="none"/></svg><div><b>Ayaan</b>Infra &amp; Interiors</div></div>
-   <div class="mk" style="text-align:right"><div><small>in association with</small><b>Concrete World</b></div><svg width="38" height="38" viewBox="0 0 40 40"><rect x="1" y="1" width="38" height="38" fill="none" stroke="#B8945A"/><text x="20" y="26.5" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="18" font-weight="600" fill="#B8945A">CW</text></svg></div>
-  </div>
-  <div>
-   <p class="kick">The Luxury Turnkey Package · Amingad</p>
-   <h1>Luxury. Built on engineering.<br><i>Finished with care.</i></h1>
-   <p class="prom">Every detail specified, every stage explained, nothing hidden.</p>
-   <p class="std">Specified brands. Engineered drawings. Written warranties.</p>
-  </div>
-  <div class="gifts">
-   <div class="gift"><svg class="ic"><use href="#i-ceil"/></svg><span class="free">Free</span><h3>Complete home false ceiling</h3><p>Kitchen included. Excludes passage, bathrooms, wet areas.</p></div>
-   <div class="gift"><svg class="ic"><use href="#i-ups"/></svg><span class="free">Free</span><h3>UPS power backup</h3><p>Installed by Ayaan Infra &amp; Interiors.</p></div>
-  </div>
- </header>
+ <div class="marks">
+  <svg width="40" height="40" viewBox="0 0 40 40"><path d="M3 18L20 4l17 14v18H3z" fill="#4B6B53"/><path d="M13 32l7-17 7 17M15.6 26h8.8" stroke="#F3EEE4" stroke-width="2.2" fill="none"/></svg>
+  <div style="text-align:left"><b style="font:600 20px/1 var(--serif);color:var(--cream)">Ayaan</b><br>Infra &amp; Interiors</div>
+  <i></i>
+  <div style="text-align:right">in association with<br><b style="font:600 20px/1 var(--serif);color:var(--cream)">Concrete World</b></div>
+  <svg width="40" height="40" viewBox="0 0 40 40"><rect x="1" y="1" width="38" height="38" fill="none" stroke="#B8945A"/><text x="20" y="26.5" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="18" font-weight="600" fill="#B8945A">CW</text></svg>
+ </div>
 
- <main class="body" id="specs"></main>
+ <p class="kick">The Luxury Turnkey Package</p>
+ <h1>Luxury. Built on engineering.<br><em>Finished with care.</em></h1>
+ <div class="orn"><span></span></div>
+ <p class="prom">Every detail specified. Every stage explained. Nothing hidden.</p>
 
- <section class="row">
-  <div><p class="lab">How we work · you pay as each stage is finished</p><div class="tl" id="tl"></div></div>
-  <div><p class="lab">Warranties and inclusions</p>
-   <div class="meds">
-    <div class="med"><div class="c"><b>10</b><small>years</small></div><p>JSW Halo paint</p></div>
-    <div class="med"><div class="c"><b>11</b><small>years</small></div><p>Lisha switches</p></div>
-    <div class="med f"><div class="c"><b>Free</b><small>UPS</small></div><p>Power backup</p></div>
-    <div class="med f"><div class="c"><b>Free</b><small>ceiling</small></div><p>False ceiling</p></div>
-   </div>
-  </div>
- </section>
+ <svg class="hero" viewBox="0 16 800 344" aria-label="Front elevation of a modern two-storey home with its footings shown below ground">
+  <rect x="0" y="292" width="800" height="68" fill="#18223a"/>
+  <rect x="0" y="292" width="800" height="68" fill="url(#hatch)"/>
+  <!-- dimension line -->
+  <g stroke="#F3EEE4" stroke-opacity=".3" fill="none"><path d="M222 30h458M222 24v12M680 24v12"/></g>
+  <!-- footings -->
+  <g stroke="#B8945A" fill="none" stroke-dasharray="4 3" opacity=".75">
+   <path d="M216 292v36M356 292v36M496 292v36M626 292v36"/>
+   <path d="M196 340l14-12h12l14 12zM336 340l14-12h12l14 12zM476 340l14-12h12l14 12zM606 340l14-12h12l14 12z"/>
+   <path d="M192 340h48v8h-48zM332 340h48v8h-48zM472 340h48v8h-48zM602 340h48v8h-48z"/>
+  </g>
+  <!-- tree -->
+  <path d="M96 292v-66" stroke="#7a6444" stroke-width="3"/>
+  <circle cx="96" cy="206" r="32" fill="#4B6B53"/><circle cx="74" cy="228" r="22" fill="#42604a"/><circle cx="120" cy="226" r="24" fill="#55775d"/>
+  <!-- compound wall -->
+  <rect x="26" y="258" width="150" height="34" fill="#26345a" stroke="#B8945A" stroke-opacity=".5"/>
+  <rect x="22" y="248" width="14" height="44" fill="#2f3e63" stroke="#B8945A" stroke-opacity=".6"/>
+  <rect x="166" y="248" width="14" height="44" fill="#2f3e63" stroke="#B8945A" stroke-opacity=".6"/>
+  <!-- plinth -->
+  <rect x="180" y="278" width="480" height="14" fill="#2A3858" stroke="#B8945A" stroke-opacity=".8"/>
+  <!-- ground floor -->
+  <rect x="190" y="168" width="460" height="110" fill="#26345a"/>
+  <rect x="566" y="168" width="84" height="110" fill="#33446b"/>
+  <g stroke="#B8945A" stroke-opacity=".35"><path d="M566 190h84M566 212h84M566 234h84M566 256h84"/></g>
+  <!-- first floor slab -->
+  <rect x="170" y="160" width="500" height="10" fill="#F3EEE4"/>
+  <!-- first floor -->
+  <rect x="236" y="74" width="444" height="86" fill="#2F3E63"/>
+  <rect x="226" y="64" width="464" height="10" fill="#F3EEE4"/>
+  <!-- main door with black granite frame -->
+  <rect x="236" y="190" width="64" height="88" fill="#0c111d"/>
+  <rect x="244" y="196" width="48" height="82" fill="#8A6D3B"/>
+  <g stroke="#6c5530"><path d="M256 202v70M268 202v70M280 202v70"/></g>
+  <path d="M287 222v30" stroke="#F3EEE4" stroke-width="2"/>
+  <!-- ground glazing -->
+  <rect x="334" y="188" width="206" height="70" fill="url(#glass)" stroke="#B8945A"/>
+  <path d="M403 188v70M471 188v70" stroke="#B8945A"/>
+  <path d="M346 250l30-54M418 250l24-46" stroke="#F3EEE4" stroke-opacity=".18" stroke-width="6"/>
+  <!-- first floor glazing and SS railing -->
+  <rect x="266" y="90" width="254" height="56" fill="url(#glass)" stroke="#B8945A"/>
+  <path d="M351 90v56M436 90v56" stroke="#B8945A"/>
+  <path d="M286 140l22-44M370 140l18-38" stroke="#F3EEE4" stroke-opacity=".16" stroke-width="6"/>
+  <g stroke="#dfe3ea" stroke-opacity=".85"><path d="M262 130h262M262 146h262"/><path d="M270 130v16M300 130v16M330 130v16M360 130v16M390 130v16M420 130v16M450 130v16M480 130v16M510 130v16"/></g>
+  <!-- louvres -->
+  <g stroke="#B8945A" stroke-opacity=".8"><path d="M540 82v70M550 82v70M560 82v70M570 82v70M580 82v70M590 82v70M600 82v70M610 82v70M620 82v70M630 82v70M640 82v70M650 82v70M660 82v70M670 82v70"/></g>
+  <!-- elevation lights -->
+  <path d="M318 182l-14 46h40z" fill="url(#glow)"/><circle cx="318" cy="181" r="3" fill="#F0D9A8"/>
+  <path d="M556 182l-14 46h40z" fill="url(#glow)"/><circle cx="556" cy="181" r="3" fill="#F0D9A8"/>
+  <path d="M250 80l-12 40h34z" fill="url(#glow)"/><circle cx="250" cy="79" r="2.6" fill="#F0D9A8"/>
+  <!-- porch railing -->
+  <g stroke="#dfe3ea" stroke-opacity=".8"><path d="M196 252h34M196 278v-26M207 278v-26M218 278v-26M229 278v-26"/></g>
+  <!-- sliding gate -->
+  <g stroke="#B8945A"><path d="M676 258h110M676 292h110"/><path d="M684 258v34M694 258v34M704 258v34M714 258v34M724 258v34M734 258v34M744 258v34M754 258v34M764 258v34M774 258v34"/></g>
+  <rect x="668" y="246" width="10" height="46" fill="#2f3e63" stroke="#B8945A" stroke-opacity=".6"/>
+  <path d="M0 292h800" stroke="#B8945A"/>
+  
+ </svg>
 
- <p class="brands"><b>Brands we specify</b><span id="brands"></span></p>
+ <div class="gifts">
+  <div class="gift"><span class="tag">FREE</span><svg class="ic"><use href="#i-ceil"/></svg><div><h3>Complete home false ceiling</h3><p>Kitchen included · excludes passage, baths, wet areas</p></div></div>
+  <div class="gift"><span class="tag">FREE</span><svg class="ic"><use href="#i-ups"/></svg><div><h3>UPS power backup</h3><p>Supplied and installed by Ayaan</p></div></div>
+ </div>
 
- <footer class="foot">
-  <div><p class="g">Project engineer and proprietor</p><p class="nm">Er. Ameersuhel A Khan</p><p>B.E. Civil</p></div>
-  <div><p>AK Plaza, Bagalkot Road, Amingad 587112</p><p><span class="g">Call</span> 8660775309 · 7619297476</p><p><span class="g">Email</span> concreteworldaminagad@gmail.com</p></div>
-  <div style="text-align:right"><p>Concrete World</p><p class="note">Everything your building needs.<br>GST registered</p></div>
- </footer>
+ <div class="pill" id="pill"></div>
+
+ <div class="steps" id="steps"></div>
+ <p class="brands" id="brands"></p>
+
+ <div class="foot">
+  <p class="nm">Er. Ameersuhel A Khan</p>
+  <p class="role">B.E. Civil · Project engineer and proprietor</p>
+  <p class="ct">AK Plaza, Bagalkot Road, Amingad 587112<span>·</span>8660775309 · 7619297476<br>concreteworldaminagad@gmail.com</p>
+ </div>
 </section>
-
 <script>
 {
 const $=id=>document.getElementById(id);
-const blocks=[
- [["Structure","hinge",[
-  ["Cement","UltraTech for RCC; JSW for plaster and brickwork"],
-  ["Steel","Kamadhenu TMT, 16 mm column main bars"],
-  ["Columns","Per engineered plan, no limit"],
-  ["Footings","Proper treatment; DPC on plinth beam"],
-  ["Termites","Anti-termite chemical in backfill"],
-  ["Bricks","First-class red bricks"],
-  ["Sewer","SWR laid before plinth beam is cast"],
-  ["Slabs","Supervised; Dr. Fixit LW+ in every slab"],
-  ["Boundary","Compound wall on a beam, short columns"]]]],
- [["Electrical","bulb",[
-  ["Wiring","V-Guard or Birla Ultravolt, FR copper"],
-  ["Boxes","GM or Havells, metal"],
-  ["Switches","Lisha grey, 11-year warranty"],
-  ["Points","AC per bedroom; chimney, UPS, fridge, geyser"],
-  ["Lighting","Sturlite; elevation lighting"]]],
-  ["Plumbing","drop",[
-  ["Hot, solar","Astral CPVC"],
-  ["Cold","Supreme UPVC, high-pressure"],
-  ["Drainage","Supreme SWR, heavy-duty"],
-  ["Fittings","Essco by Jaquar CP, mixers, commode"],
-  ["Tank","Supreme 1000 L, 3-layer"]]]],
- [["Doors and windows","window",[
-  ["Main door","Teakwood, black granite frame"],
-  ["Lock","Boss or Godrej"],
-  ["Interior","Teak frame, laminated door"],
-  ["Bathroom","PVC chowkat and door"],
-  ["Hardware","Stainless steel"],
-  ["Windows","UPVC sliding"]]],
-  ["Finishes","rail",[
-  ["Floor","Vitrified tile or granite"],
-  ["Bath walls","Digital wall tiles"],
-  ["Counter","High-polish black granite"],
-  ["Wet floors","Anti-skid tiles"],
-  ["Paint","JSW Halo (10 yr) or Asian Paints Royale (8 yr)"],
-  ["Exterior","Silicone weatherproof paint"],
-  ["Arrival","SS porch railing; MS gate and stair railing"]]]]];
-$('specs').innerHTML=blocks.map(col=>`<div>${col.map(([t,i,rows])=>`<div class="blk"><h2><svg class="ic"><use href="#i-${i}"/></svg>${t}</h2><dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>`).join('')}</div>`).join('');
-
-const tl=[["Engineer","Plan engineered, items specified"],["Contract","Scope, brands, payments agreed"],["Build","Pay after each finished stage"],["Hand over","Home handed over with warranties"]];
-$('tl').innerHTML=tl.map(([t,d],i)=>`<div class="st"><div class="n">${i+1}</div><h4>${t}</h4><p>${d}</p></div>`).join('');
-
-$('brands').textContent=["UltraTech","JSW","Kamadhenu","V-Guard","Birla Ultravolt","GM","Havells","Lisha","Sturlite","Astral","Supreme","Essco by Jaquar","Dr. Fixit (Pidilite)","Vasavi","Asian Paints","Boss","Godrej"].join(' · ');
-
+const pill=[
+ ["switch","Engineered structure","Sized by calculation. UltraTech, Kamadhenu 16 mm TMT."],
+ ["drop","Guarded against damp","Anti-termite, DPC on plinth, Dr. Fixit in every slab."],
+ ["ac","Comfort, pre-planned","AC point in every bedroom. Lisha switches, 11-year warranty."],
+ ["door","A grand entrance","Teakwood door, black granite frame, Godrej or Boss lock."],
+ ["window","Premium finishes","Vitrified or granite floors. JSW Halo, 10-year warranty."],
+ ["check","One team, one contract","Design to handover, one point of contact."]];
+$('pill').innerHTML=pill.map(([i,t,d])=>`<div class="pl"><svg class="ic"><use href="#i-${i}"/></svg><h4>${t}</h4><p>${d}</p></div>`).join('');
+$('steps').innerHTML=["Engineered plan","Written contract","Pay per finished stage","Handover with warranties"].map((t,i)=>`<span><b>${i+1}</b>${t}</span>`).join('<i></i>');
+$('brands').textContent=["UltraTech","JSW","Kamadhenu","Havells","Lisha","Astral","Supreme","Essco by Jaquar","Dr. Fixit","Asian Paints","Godrej"].join('  ·  ');
 const fit=()=>document.documentElement.style.setProperty('--z',Math.min(1,(document.documentElement.clientWidth-24)/794));
 fit();addEventListener('resize',fit);
 }
